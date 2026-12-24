@@ -1,0 +1,32 @@
+QTextEdit
+{
+    border: none;
+    border-radius: 0px;
+    background: transparent;
+    padding: 0px;
+}
+
+QTextEdit:focus
+{
+    border: none;
+}
+
+QTextEdit:pressed
+{
+    border: none;
+}
+
+QTextEdit#conference
+{
+    border: 1px solid @accentBorder;
+}
+
+QTextEdit#conference:focus
+{
+    border-color: @accentTitle;
+}
+
+QTextEdit#conference:pressed
+{
+    border-color: @btnHighlight;
+}

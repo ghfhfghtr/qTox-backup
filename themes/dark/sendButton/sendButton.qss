@@ -1,0 +1,26 @@
+QPushButton
+{
+    background-color: @btnHighlight;
+    background-image: url("@getImagePath(sendButton/sendButton.svg)");
+    background-repeat: none;
+    background-position: center;
+    border: none;
+    border-radius: 5px;
+    width: 50px;
+    height: 50px;
+}
+
+QPushButton:hover
+{
+    background-color: @themeLight;
+}
+
+QPushButton:pressed
+{
+    background-color: @themeDark;
+}
+
+QPushButton:focus
+{
+    outline: none;
+}

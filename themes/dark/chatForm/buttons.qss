@@ -1,0 +1,240 @@
+QAbstractButton#quickReplyBtn[online="false"]
+{
+    background-color: @secondaryText;
+}
+
+/* 快捷回复按钮（顶栏，原阅后即焚按钮位置） */
+QAbstractButton#quickReplyBtn
+{
+    background-color: @btnHighlight;
+    border: none;
+    border-radius: 6px;
+    width: 50px;
+    height: 40px;
+    font-size: 22px;
+    color: @mainText;
+}
+
+QAbstractButton#quickReplyBtn:hover
+{
+    background-color: @themeDark;
+}
+
+/* Recording UI */
+
+QLabel#recordingTimeLabel
+{
+    color: @mainText;
+    font-size: 14px;
+    padding: 0px 8px;
+}
+
+QAbstractButton#recordingPauseButton
+{
+    background-image: url("@getImagePath(chatForm/recordingPauseButton.svg)");
+    border-radius: 3px;
+    width: 32px;
+    height: 32px;
+    background-color: @btnHighlight;
+}
+
+QAbstractButton#recordingPauseButton[paused="true"]
+{
+    background-image: url("@getImagePath(chatForm/recordingResumeButton.svg)");
+}
+
+QAbstractButton#recordingDiscardButton
+{
+    background-image: url("@getImagePath(chatForm/recordingDiscardButton.svg)");
+    border-radius: 3px;
+    width: 32px;
+    height: 32px;
+    background-color: @btnHighlight;
+}
+
+/* 输入框容器右侧竖线分隔 */
+QStackedWidget#inputStack
+{
+    border: none;
+    background: transparent;
+}
+
+QWidget#recordingWidget
+{
+    border: 1px solid @groundExtra;
+    border-radius: 6px;
+    background: @groundBase;
+}
+
+/* Search button in header — uses setIcon, no background-image */
+QAbstractButton#searchButton
+{
+    width: 28px;
+    height: 28px;
+    background-color: transparent;
+    border: none;
+}
+
+QAbstractButton#searchButton:hover
+{
+    background-color: @btnHighlightSoft;
+    border-radius: 14px;
+}
+
+/* Header */
+
+QAbstractButton#volButton,
+QAbstractButton#micButton
+{
+    background-color: transparent;
+    background-image: none;
+    border-image: none;
+    width: 0px;
+    height: 0px;
+    border: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+QAbstractButton#videoButton
+{
+    background-image: url("@getImagePath(chatForm/videoButton.svg)");
+    width: 28px;
+    height: 28px;
+    background-color: transparent;
+}
+
+QAbstractButton#videoButton:hover
+{
+    background-image: url("@getImagePath(chatForm/videoButton.svg)");
+    background-color: @btnHighlightSoft;
+    border-radius: 14px;
+}
+
+QAbstractButton#videoButton[state="gray"]
+{
+    background-image: url("@getImagePath(chatForm/videoButtonOff.svg)");
+}
+
+QAbstractButton#videoButton[state="red"]
+{
+    background-image: url("@getImagePath(chatForm/videoButtonRed.svg)");
+}
+
+QAbstractButton#videoButton[state="yellow"]
+{
+    background-image: url("@getImagePath(chatForm/videoButtonYellow.svg)");
+}
+
+QAbstractButton#callButton
+{
+    background-image: url("@getImagePath(chatForm/callButton.svg)");
+    width: 28px;
+    height: 28px;
+    background-color: transparent;
+}
+
+QAbstractButton#callButton:hover
+{
+    background-image: url("@getImagePath(chatForm/callButton.svg)");
+    background-color: @btnHighlightSoft;
+    border-radius: 14px;
+}
+
+QAbstractButton#callButton[state="gray"]
+{
+    background-image: url("@getImagePath(chatForm/callButtonOff.svg)");
+}
+
+QAbstractButton#callButton[state="red"]
+{
+    background-image: url("@getImagePath(chatForm/callButtonRed.svg)");
+}
+
+QAbstractButton#callButton[state="yellow"]
+{
+    background-image: url("@getImagePath(chatForm/callButtonYellow.svg)");
+}
+
+/* SearchLine */
+
+QAbstractButton#searchSettingsButton
+{
+    background-image: url("@getImagePath(chatForm/searchSettingsButton.svg)");
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    width: 20px;
+    height: 20px;
+}
+
+QAbstractButton#searchHideButton
+{
+    background-image: url("@getImagePath(chatForm/searchHideButton.svg)");
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    width: 20px;
+    height: 20px;
+}
+
+QAbstractButton#searchUpButton
+{
+    background-image: url("@getImagePath(chatForm/searchUpButton.svg)");
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    width: 20px;
+    height: 20px;
+}
+
+QAbstractButton#searchDownButton
+{
+    background-image: url("@getImagePath(chatForm/searchDownButton.svg)");
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    width: 20px;
+    height: 20px;
+}
+
+QAbstractButton#choiceDateButton
+{
+    background-image: url("@getImagePath(chatForm/searchCalendarButton.svg)");
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    width: 20px;
+    height: 20px;
+}
+
+QAbstractButton#startButton
+{
+    border-radius: 12px;
+    height: 24px;
+    color: @mainText;
+    padding: 0px 10px;
+}
+
+/* Common */
+
+QAbstractButton
+{
+    background-repeat: none;
+    background-position: center;
+    border: none;
+}
+
+QAbstractButton:disabled
+{
+    color: @secondaryText;
+    background-color: @secondaryText;
+}
+
+QAbstractButton:focus
+{
+    outline: none;
+}
+
+/* 输入工具按钮不绘制外围描边。 */
+QAbstractButton#emoteButton, QAbstractButton#actionButton, QAbstractButton#attachButton { border: none; }

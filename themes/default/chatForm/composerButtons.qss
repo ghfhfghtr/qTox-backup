@@ -1,0 +1,63 @@
+/* 输入区共用圆形按钮：尺寸与圆角一致，不使用偏移外边距。 */
+QAbstractButton#emoteButton,
+QAbstractButton#actionButton,
+QAbstractButton#attachButton
+{
+    border: none;
+    border-radius: 18px;
+    width: 36px;
+    height: 36px;
+    margin: 0px;
+    padding: 0px;
+    background-color: transparent;
+}
+QAbstractButton#emoteButton:hover,
+QAbstractButton#actionButton:hover,
+QAbstractButton#attachButton:hover
+{
+    background-color: @btnHighlightSoft;
+}
+QAbstractButton#actionButton[recording="true"]
+{
+    background-color: rgba(229, 57, 53, 0.2);
+}
+QAbstractButton#actionButton[recording="true"]:hover
+{
+    background-color: rgba(229, 57, 53, 0.3);
+}
+
+/* ===== Search button — 无方框，只留图标 ===== */
+QAbstractButton#searchButton
+{
+    background: transparent;
+    background-image: none;
+    border: none;
+    padding: 0px;
+    margin: 0px;
+    width: 28px;
+    height: 28px;
+}
+
+QAbstractButton#searchButton:hover,
+QAbstractButton#searchButton:pressed,
+QAbstractButton#searchButton:focus,
+QAbstractButton#searchButton:disabled
+{
+    background: transparent;
+    background-image: none;
+    border-radius: 14px;
+}
+
+
+/* SearchForm uses scalable QIcon instead of an unthemed background image. */
+QAbstractButton#searchSettingsButton, QAbstractButton#searchHideButton,
+QAbstractButton#searchUpButton, QAbstractButton#searchDownButton,
+QAbstractButton#choiceDateButton { background-image: none; }
+
+/* 各平台悬停均沿用圆形轮廓，禁止原生方形面板。 */
+#emoteButton, #emoteButton:hover, #emoteButton:pressed,
+#volButton, #volButton:hover, #volButton:pressed,
+#attachButton, #attachButton:hover, #attachButton:pressed,
+#actionButton, #actionButton:hover, #actionButton:pressed {
+    border: none; border-radius: 18px;
+}

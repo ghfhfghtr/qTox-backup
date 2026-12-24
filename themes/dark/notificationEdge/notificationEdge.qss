@@ -1,0 +1,9 @@
+NotificationEdgeWidget
+{
+    background-color: @btnHighlight;
+}
+
+NotificationEdgeWidget > QLabel
+{
+    color: @mainText;
+}

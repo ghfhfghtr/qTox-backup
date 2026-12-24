@@ -1,0 +1,470 @@
+QMenu
+{
+    background-color: @groundBase;
+    color: @mainText;
+    border: 1px solid @accentBorder;
+    border-radius: 8px;
+    padding: 2px;
+}
+
+QMenu::item
+{
+    padding: 3px 6px 3px 2px;
+    border-radius: 4px;
+}
+
+QMenu::icon
+{
+    padding-right: 2px;
+}
+
+QMenu::item:selected
+{
+    background-color: @accentBorder;
+    color: @mainText;
+}
+
+QMenu::separator
+{
+    height: 1px;
+    background: @accentBorder;
+    margin: 4px 8px;
+}
+
+QMainWindow, QWidget#centralwidget
+{
+    background-color: @groundBase;
+}
+
+QDialog
+{
+    background: @groundBase;
+}
+
+QWidget#contentWidget
+{
+    background: @groundBase;
+}
+
+QTabWidget
+{
+    background-color: @groundBase;
+}
+
+QTabWidget::pane
+{
+    padding: 0px;
+    border: none;
+}
+
+QTabBar::tab:selected
+{
+    background: @themeDark;
+    color: @mainText;
+    border-bottom: 2px solid @accentBorder;
+}
+
+QTabBar::tab:!selected
+{
+    background: @groundExtra;
+    color: @secondaryText;
+}
+
+QLabel
+{
+    color: @mainText;
+}
+
+QListView
+{
+    color: @mainText;
+}
+
+QTreeWidget, QTreeView
+{
+    background-color: @groundBase;
+    alternate-background-color: @groundExtra;
+    color: @mainText;
+}
+
+QTreeWidget::item, QTreeView::item
+{
+    padding: 2px 0px;
+}
+
+QHeaderView
+{
+    background-color: @groundExtra;
+}
+
+QHeaderView::section
+{
+    background-color: @groundExtra;
+    color: @mainText;
+    border: none;
+    padding: 4px;
+}
+
+QTextEdit, QPlainTextEdit
+{
+    border-color: @accentBorder;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 6px;
+    background: @groundBase;
+    color: @mainText;
+}
+
+QListWidget
+{
+    background-color: @groundBase;
+}
+
+QMessageBox
+{
+    background-color: @groundBase;
+}
+
+QCheckBox
+{
+    color: @mainText;
+}
+
+QCheckBox::indicator {
+    width: 12px;
+    height: 12px;
+    border: 2px solid @accentBorder;
+    border-radius: 2px;
+}
+
+QCheckBox::indicator:checked {
+    image: url("@getImagePath(settings/checkboxChecked.svg)");
+}
+
+QCheckBox::indicator:checked:pressed,
+QCheckBox::indicator:unchecked:pressed {
+    background: @accentBorder;
+}
+
+QCheckBox:disabled
+{
+    color: @secondaryText;
+}
+
+QCheckBox:indicator:disabled {
+    border: 2px solid @secondaryText;
+    border-radius: 2px;
+}
+
+QCheckBox:indicator:checked:disabled {
+    image: url("@getImagePath(settings/checkboxCheckedDisabled.svg)");
+}
+
+QSpinBox, QDoubleSpinBox
+{
+    background: @groundBase;
+    color: @mainText;
+}
+
+QSpinBox:disabled, QDoubleSpinBox:disabled
+{
+    background: @groundExtra;
+    color: @secondaryText;
+}
+
+QGroupBox
+{
+    color: @mainText;
+    background-color: @cardBackground;
+    border: 1px solid @cardBorder;
+    border-radius: 8px;
+}
+
+QGroupBox::title
+{
+    color: @accentTitle;
+    font: @bigBold;
+}
+
+QComboBox
+{
+    color: @mainText;
+    background-color: @groundBase;
+    border: 1px solid @accentBorder;
+    border-radius: 8px;
+    padding: 4px 30px 4px 10px;
+    min-height: 18px;
+}
+
+QComboBox:hover
+{
+    border-color: @accentTitle;
+}
+
+QComboBox:focus
+{
+    border-color: @accentTitle;
+}
+
+QComboBox:disabled
+{
+    color: @secondaryText;
+    background-color: @groundExtra;
+    border-color: @secondaryText;
+}
+
+QComboBox QAbstractItemView {
+    background-color: @groundBase;
+    border: 1px solid @accentBorder;
+    padding: 0px;
+    margin: 0px;
+    selection-background-color: @accentBorder;
+}
+QComboBox QAbstractItemView::item { padding: 2px 8px; }
+
+QComboBox::drop-down
+{
+    border: none;
+    width: 26px;
+}
+
+QComboBox::down-arrow
+{
+    image: url("@getImagePath(ui/comboDownArrow.svg)");
+    width: 12px;
+    height: 12px;
+}
+
+QAbstractSpinBox
+{
+    background-color: @groundBase;
+    color: @mainText;
+    border: 1px solid @accentBorder;
+    border-radius: 8px;
+    padding: 4px 8px;
+    min-height: 18px;
+}
+
+QAbstractSpinBox:hover
+{
+    border-color: @accentTitle;
+}
+
+QAbstractSpinBox:focus
+{
+    border-color: @accentTitle;
+}
+
+QAbstractSpinBox:disabled
+{
+    color: @secondaryText;
+    background-color: @groundExtra;
+    border-color: @secondaryText;
+}
+
+QAbstractSpinBox::up-button, QAbstractSpinBox::down-button
+{
+    border: none;
+    background: transparent;
+    width: 22px;
+}
+
+QAbstractSpinBox::up-button
+{
+    subcontrol-position: top right;
+}
+
+QAbstractSpinBox::down-button
+{
+    subcontrol-position: bottom right;
+}
+
+QAbstractSpinBox::up-arrow, QSpinBox::up-arrow, QDoubleSpinBox::up-arrow, QDateTimeEdit::up-arrow
+{
+    image: url("@getImagePath(ui/spinUpArrow.svg)");
+    width: 12px;
+    height: 12px;
+}
+
+QAbstractSpinBox::down-arrow, QSpinBox::down-arrow, QDoubleSpinBox::down-arrow, QDateTimeEdit::down-arrow
+{
+    image: url("@getImagePath(ui/spinDownArrow.svg)");
+    width: 12px;
+    height: 12px;
+}
+
+QLineEdit
+{
+    background: @groundBase;
+    color: @mainText;
+    border: 1px solid @accentBorder;
+    border-radius: 8px;
+    padding: 4px 10px;
+}
+
+QLineEdit:hover
+{
+    border-color: @accentTitle;
+}
+
+QLineEdit:focus
+{
+    border-color: @accentTitle;
+}
+
+QLineEdit:disabled
+{
+    background-color: @groundExtra;
+    color: @secondaryText;
+    border-color: @secondaryText;
+}
+
+QScrollArea
+{
+    background-color: @groundBase;
+    padding: 0px;
+    border: none;
+}
+
+QScrollArea > QWidget > QWidget
+{
+    background: transparent;
+}
+
+QScrollArea::corner
+{
+    background-color: @groundBase;
+    border: none;
+}
+
+QScrollBar:vertical
+{
+    background: transparent;
+    width: 4px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical
+{
+    background-color: @scrollBarHandle;
+    min-height: 30px;
+    border-radius: 2px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical:hover
+{
+    background-color: @scrollBarHandleHover;
+}
+
+QScrollBar::handle:vertical:pressed
+{
+    background-color: @scrollBarHandlePressed;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical
+{
+    height: 0;
+    background: transparent;
+}
+
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical
+{
+    background: none;
+}
+
+/* using last is a bit of a hack, but QTabBar otherwise doesn't allow selecting single tabs */
+QTabBar::tab:last:!selected[update-available=true]
+{
+    background-color: @btnHighlight;
+}
+
+QPushButton#updateAvailableButton
+{
+    background-color: @btnHighlight;
+}
+
+QScrollBar:horizontal
+{
+    background: transparent;
+    height: 4px;
+    margin: 0px;
+}
+
+QScrollBar::handle:horizontal
+{
+    background-color: @scrollBarHandle;
+    min-width: 30px;
+    border-radius: 2px;
+    margin: 0px;
+}
+
+QScrollBar::handle:horizontal:hover
+{
+    background-color: @scrollBarHandleHover;
+}
+
+QScrollBar::handle:horizontal:pressed
+{
+    background-color: @scrollBarHandlePressed;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal
+{
+    width: 0;
+    background: transparent;
+}
+
+QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal
+{
+    background: none;
+}
+
+QGraphicsView
+{
+    padding: 0px;
+    border: none;
+}
+
+QToolTip
+{
+    background-color: @tooltipBg;
+    color: @tooltipText;
+    border: 1px solid @accentBorder;
+    border-radius: 6px;
+    padding: 5px 8px;
+    font-size: 12px;
+}
+
+QRadioButton
+{
+    background: @groundBase;
+    color: @mainText;
+}
+
+QPushButton
+{
+    background: @btnHighlight;
+    color: @mainText;
+}
+
+QPushButton:hover
+{
+    background: @accentTitle;
+}
+
+QPushButton:pressed
+{
+    background: @themeDark;
+}
+
+QSplitter::handle
+{
+    background-color: @groundBase;
+}
+
+QLabel#unstableVersion
+{
+    color: @mainText;
+    background-color: @yellow;
+}

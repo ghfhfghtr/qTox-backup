@@ -1,0 +1,24 @@
+/* 星夜青：深墨蓝底、青色强调、少量靛紫选中态。 */
+__BUTTON_SURFACE__
+QWidget#leftPanel, QWidget#navRail {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:1,stop:0 __NAV__,stop:1 __NAVRAISED__);
+}
+#navRail QPushButton:checked { background: __SOFT__; }
+QGroupBox, #profileHero, #profileCard, #profileIdentityCard, #dangerCard {
+    background: __CARD_FILL__; color: __TEXT__; border-color: __BORDER__;
+}
+QGroupBox::title { color: __TEXT__; }
+QLineEdit, QTextEdit, QPlainTextEdit, QComboBox, QAbstractSpinBox {
+    background: __INPUT__; color: __TEXT__; border-color: __BORDER__;
+}
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus, QComboBox:focus, QAbstractSpinBox:focus {
+    border-color: __ACCENT__;
+}
+QTabBar::tab { background: __INPUT__; color: __SECONDARY__; }
+QTabBar::tab:selected { background: __SOFT__; color: __TEXT__; border-bottom-color: __VIOLET__; }
+QTabBar::tab:hover { background: __SOFT__; color: __ACCENT__; }
+QProgressBar { background: __INPUT__; color: __TEXT__; border-color: __BORDER__; }
+QProgressBar::chunk { background: qlineargradient(x1:0,y1:0,x2:1,y2:0,stop:0 __ACCENT__,stop:1 __VIOLET__); }
+QSlider::groove:horizontal { background: __INPUT__; border-color: __BORDER__; }
+QSlider::sub-page:horizontal { background: qlineargradient(x1:0,y1:0,x2:1,y2:0,stop:0 __ACCENT__,stop:1 __VIOLET__); }
+QSlider::handle:horizontal { background: __ACCENT__; border-color: __ACCENT__; }

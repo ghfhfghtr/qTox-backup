@@ -1,0 +1,1 @@
+{"version":"@PROJECT_VERSION@","build":"@QTOX_BUILD_ID@","git":"@GIT_VERSION@"}
