@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>qTox 登录界面重新设计方案</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+    background: #1a1b2e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    color: #e0e0e0;
+    padding: 30px 20px;
+  }
+
+  .page-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+  }
+  .page-subtitle {
+    font-size: 13px;
+    color: #8888aa;
+    margin-bottom: 30px;
+  }
+
+  /* ===== 方案 A：居中卡片 ===== */
+  .section-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #6c6cff;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    align-self: flex-start;
+    max-width: 480px;
+    width: 100%;
+  }
+
+  .card-a {
+    width: 480px;
+    background: #22233a;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    margin-bottom: 50px;
+  }
+  .card-a .brand {
+    text-align: center;
+    padding: 36px 40px 28px;
+    background: linear-gradient(135deg, #2a2b4a 0%, #1e1f36 100%);
+  }
+  .card-a .brand .logo {
+    width: 64px; height: 64px;
+    background: linear-gradient(135deg, #00d4aa, #00b4d8);
+    border-radius: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 900;
+    color: #fff;
+    margin-bottom: 14px;
+    letter-spacing: -1px;
+  }
+  .card-a .brand h1 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+  }
+  .card-a .brand p {
+    font-size: 12px;
+    color: #7a7a9a;
+  }
+
+  .card-a .tabs {
+    display: flex;
+    border-bottom: 1px solid #2e2f4a;
+  }
+  .card-a .tabs .tab {
+    flex: 1;
+    padding: 14px 0;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: #6a6a8a;
+    cursor: pointer;
+    transition: all 0.2s;
+    border-bottom: 2px solid transparent;
+  }
+  .card-a .tabs .tab.active {
+    color: #00d4aa;
+    border-bottom-color: #00d4aa;
+  }
+  .card-a .tabs .tab:hover:not(.active) {
+    color: #aaaacc;
+  }
+
+  .card-a .form-body {
+    padding: 28px 40px 32px;
+  }
+
+  .card-a .field-group {
+    margin-bottom: 18px;
+  }
+  .card-a .field-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #7a7a9a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+  }
+  .card-a .field-group input {
+    width: 100%;
+    padding: 12px 16px;
+    background: #1a1b2e;
+    border: 1.5px solid #2e2f4a;
+    border-radius: 10px;
+    color: #e0e0e0;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .card-a .field-group input:focus {
+    border-color: #00d4aa;
+  }
+  .card-a .field-group input::placeholder {
+    color: #4a4a6a;
+  }
+
+  .card-a .field-row {
+    display: flex;
+    gap: 12px;
+  }
+  .card-a .field-row .field-group {
+    flex: 1;
+  }
+
+  .card-a .strength-bar {
+    height: 4px;
+    background: #2e2f4a;
+    border-radius: 2px;
+    margin-top: -8px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .card-a .strength-bar .fill {
+    height: 100%;
+    width: 60%;
+    background: linear-gradient(90deg, #00d4aa, #00b4d8);
+    border-radius: 2px;
+  }
+
+  .card-a .toggle-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .card-a .toggle-row .toggle {
+    width: 36px; height: 20px;
+    background: #00d4aa;
+    border-radius: 10px;
+    position: relative;
+    cursor: pointer;
+  }
+  .card-a .toggle-row .toggle::after {
+    content: '';
+    position: absolute;
+    width: 16px; height: 16px;
+    background: #fff;
+    border-radius: 50%;
+    top: 2px; right: 2px;
+    transition: all 0.2s;
+  }
+  .card-a .toggle-row .toggle.off {
+    background: #3a3b5a;
+  }
+  .card-a .toggle-row .toggle.off::after {
+    right: auto; left: 2px;
+  }
+  .card-a .toggle-row span {
+    font-size: 13px;
+    color: #8888aa;
+  }
+
+  .card-a .btn-primary {
+    width: 100%;
+    padding: 13px 0;
+    background: linear-gradient(135deg, #00d4aa, #00b4d8);
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    letter-spacing: 0.5px;
+  }
+  .card-a .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(0, 212, 170, 0.3);
+  }
+  .card-a .btn-secondary {
+    width: 100%;
+    padding: 11px 0;
+    background: transparent;
+    border: 1.5px solid #2e2f4a;
+    border-radius: 10px;
+    color: #7a7a9a;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 10px;
+  }
+  .card-a .btn-secondary:hover {
+    border-color: #00d4aa;
+    color: #00d4aa;
+  }
+
+  /* ===== 方案 B：左右分栏（改良版） ===== */
+  .card-b {
+    width: 640px;
+    height: 420px;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    margin-bottom: 50px;
+  }
+  .card-b .left {
+    width: 240px;
+    background: linear-gradient(160deg, #2a1f5e 0%, #1a1b2e 60%, #0d3b4a 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 30px;
+    position: relative;
+    overflow: hidden;
+  }
+  .card-b .left::before {
+    content: '';
+    position: absolute;
+    width: 200px; height: 200px;
+    background: radial-gradient(circle, rgba(0,212,170,0.12) 0%, transparent 70%);
+    top: -40px; left: -40px;
+  }
+  .card-b .left::after {
+    content: '';
+    position: absolute;
+    width: 160px; height: 160px;
+    background: radial-gradient(circle, rgba(0,180,216,0.1) 0%, transparent 70%);
+    bottom: -30px; right: -30px;
+  }
+  .card-b .left .logo-wrap {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+  }
+  .card-b .left .logo-circle {
+    width: 72px; height: 72px;
+    background: linear-gradient(135deg, #00d4aa, #00b4d8);
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: 900;
+    color: #fff;
+    margin-bottom: 16px;
+    box-shadow: 0 8px 30px rgba(0,212,170,0.25);
+  }
+  .card-b .left h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 6px;
+  }
+  .card-b .left p {
+    font-size: 11px;
+    color: #8a7abf;
+    line-height: 1.5;
+  }
+  .card-b .left .dots {
+    display: flex;
+    gap: 6px;
+    margin-top: 24px;
+    position: relative;
+    z-index: 1;
+  }
+  .card-b .left .dots span {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.2);
+  }
+  .card-b .left .dots span.active {
+    background: #00d4aa;
+    box-shadow: 0 0 8px rgba(0,212,170,0.5);
+  }
+
+  .card-b .right {
+    flex: 1;
+    background: #22233a;
+    display: flex;
+    flex-direction: column;
+  }
+  .card-b .right .tab-bar {
+    display: flex;
+    border-bottom: 1px solid #2e2f4a;
+  }
+  .card-b .right .tab-bar .tab {
+    flex: 1;
+    padding: 16px 0;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: #6a6a8a;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+  }
+  .card-b .right .tab-bar .tab.active {
+    color: #00d4aa;
+    border-bottom-color: #00d4aa;
+  }
+  .card-b .right .form-area {
+    flex: 1;
+    padding: 24px 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .card-b .right .field-group {
+    margin-bottom: 16px;
+  }
+  .card-b .right .field-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #7a7a9a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+  }
+  .card-b .right .field-group input {
+    width: 100%;
+    padding: 11px 14px;
+    background: #1a1b2e;
+    border: 1.5px solid #2e2f4a;
+    border-radius: 8px;
+    color: #e0e0e0;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .card-b .right .field-group input:focus {
+    border-color: #00d4aa;
+  }
+  .card-b .right .field-group input::placeholder {
+    color: #4a4a6a;
+  }
+  .card-b .right .btn-primary {
+    width: 100%;
+    padding: 12px 0;
+    background: linear-gradient(135deg, #00d4aa, #00b4d8);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 4px;
+  }
+  .card-b .right .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(0, 212, 170, 0.3);
+  }
+  .card-b .right .btn-ghost {
+    background: none;
+    border: none;
+    color: #6a6a8a;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 8px 0;
+    text-align: center;
+    transition: color 0.2s;
+  }
+  .card-b .right .btn-ghost:hover {
+    color: #00d4aa;
+  }
+
+  /* ===== 方案 C：全屏背景 + 居中浮动卡片 ===== */
+  .card-c {
+    width: 440px;
+    background: rgba(34, 35, 58, 0.85);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    margin-bottom: 50px;
+  }
+  .card-c .hero {
+    text-align: center;
+    padding: 40px 40px 20px;
+    position: relative;
+  }
+  .card-c .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 50%;
+    transform: translateX(-50%);
+    width: 300px; height: 150px;
+    background: radial-gradient(ellipse, rgba(0,212,170,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .card-c .hero .icon {
+    width: 56px; height: 56px;
+    background: linear-gradient(135deg, #00d4aa, #00b4d8);
+    border-radius: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 900;
+    color: #fff;
+    margin-bottom: 14px;
+    position: relative;
+    z-index: 1;
+  }
+  .card-c .hero h1 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+    position: relative;
+    z-index: 1;
+  }
+  .card-c .hero .tagline {
+    font-size: 12px;
+    color: #6a6a8a;
+    position: relative;
+    z-index: 1;
+  }
+
+  .card-c .switch-row {
+    display: flex;
+    margin: 0 40px;
+    background: #1a1b2e;
+    border-radius: 10px;
+    padding: 3px;
+    margin-bottom: 24px;
+  }
+  .card-c .switch-row .sw-btn {
+    flex: 1;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: #6a6a8a;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.25s;
+  }
+  .card-c .switch-row .sw-btn.active {
+    background: linear-gradient(135deg, #00d4aa, #00b4d8);
+    color: #fff;
+    box-shadow: 0 2px 10px rgba(0,212,170,0.3);
+  }
+
+  .card-c .form-pad {
+    padding: 0 40px 36px;
+  }
+  .card-c .field-group {
+    margin-bottom: 16px;
+  }
+  .card-c .field-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #7a7a9a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+  }
+  .card-c .field-group input {
+    width: 100%;
+    padding: 12px 16px;
+    background: #1a1b2e;
+    border: 1.5px solid #2e2f4a;
+    border-radius: 10px;
+    color: #e0e0e0;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.2s;
+  }
+  .card-c .field-group input:focus {
+    border-color: #00d4aa;
+    box-shadow: 0 0 0 3px rgba(0,212,170,0.1);
+  }
+  .card-c .field-group input::placeholder {
+    color: #4a4a6a;
+  }
+
+  .card-c .options-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+  .card-c .options-row .check-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #7a7a9a;
+  }
+  .card-c .options-row .check-item .box {
+    width: 16px; height: 16px;
+    border: 1.5px solid #3a3b5a;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    color: #00d4aa;
+  }
+
+  .card-c .btn-main {
+    width: 100%;
+    padding: 14px 0;
+    background: linear-gradient(135deg, #00d4aa, #00b4d8);
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    letter-spacing: 0.5px;
+  }
+  .card-c .btn-main:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 212, 170, 0.35);
+  }
+  .card-c .link-row {
+    text-align: center;
+    margin-top: 14px;
+  }
+  .card-c .link-row a {
+    font-size: 12px;
+    color: #6a6a8a;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .card-c .link-row a:hover {
+    color: #00d4aa;
+  }
+
+  /* ===== 浅色主题预览 ===== */
+  .card-c.light {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(0,0,0,0.06);
+  }
+  .card-c.light .hero h1 { color: #1a1b2e; }
+  .card-c.light .hero .tagline { color: #888; }
+  .card-c.light .switch-row { background: #f0f0f5; }
+  .card-c.light .switch-row .sw-btn { color: #888; }
+  .card-c.light .switch-row .sw-btn.active { color: #fff; }
+  .card-c.light .field-group label { color: #888; }
+  .card-c.light .field-group input {
+    background: #f5f5fa;
+    border-color: #ddd;
+    color: #333;
+  }
+  .card-c.light .field-group input::placeholder { color: #aaa; }
+  .card-c.light .field-group input:focus { border-color: #00c9a7; }
+  .card-c.light .options-row .check-item { color: #888; }
+  .card-c.light .options-row .check-item .box { border-color: #ccc; }
+  .card-c.light .link-row a { color: #aaa; }
+
+  .divider {
+    width: 100%;
+    max-width: 640px;
+    height: 1px;
+    background: #2e2f4a;
+    margin: 10px 0 40px;
+  }
+
+  .note-box {
+    max-width: 640px;
+    width: 100%;
+    background: #1e1f36;
+    border: 1px solid #2e2f4a;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 30px;
+  }
+  .note-box h3 {
+    font-size: 14px;
+    color: #00d4aa;
+    margin-bottom: 10px;
+  }
+  .note-box ul {
+    list-style: none;
+    padding: 0;
+  }
+  .note-box ul li {
+    font-size: 12px;
+    color: #8888aa;
+    padding: 4px 0;
+    padding-left: 16px;
+    position: relative;
+  }
+  .note-box ul li::before {
+    content: '>';
+    position: absolute;
+    left: 0;
+    color: #00d4aa;
+    font-weight: bold;
+  }
+
+  .theme-toggle {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .theme-toggle button {
+    padding: 6px 16px;
+    border-radius: 6px;
+    border: 1px solid #2e2f4a;
+    background: transparent;
+    color: #8888aa;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .theme-toggle button.active {
+    background: #00d4aa;
+    color: #fff;
+    border-color: #00d4aa;
+  }
+</style>
+</head>
+<body>
+
+<div class="page-title">qTox 登录界面重设计</div>
+<div class="page-subtitle">三种方案对比 &mdash; 点击主题切换按钮预览明暗效果</div>
+
+<!-- ==================== 方案 A ==================== -->
+<div class="section-label">方案 A &mdash; 居中卡片（推荐）</div>
+<div class="card-a">
+  <div class="brand">
+    <div class="logo">q</div>
+    <h1>qTox</h1>
+    <p>安全通信，从这里开始</p>
+  </div>
+  <div class="tabs">
+    <div class="tab active">登录档案</div>
+    <div class="tab">新建档案</div>
+  </div>
+  <div class="form-body">
+    <!-- 登录页 -->
+    <div class="field-group">
+      <label>用户名</label>
+      <input type="text" placeholder="选择或输入档案名" value="MyProfile">
+    </div>
+    <div class="field-group">
+      <label>密码</label>
+      <input type="password" placeholder="输入密码（无密码可留空）">
+    </div>
+    <div class="toggle-row">
+      <div class="toggle"></div>
+      <span>记住密码</span>
+    </div>
+    <div class="toggle-row">
+      <div class="toggle off"></div>
+      <span>自动加载（跳过登录界面）</span>
+    </div>
+    <button class="btn-primary">登 录</button>
+    <button class="btn-secondary">导入已有档案</button>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ==================== 方案 B ==================== -->
+<div class="section-label">方案 B &mdash; 左右分栏（品牌区 + 表单区）</div>
+<div class="card-b">
+  <div class="left">
+    <div class="logo-wrap">
+      <div class="logo-circle">q</div>
+      <h2>qTox</h2>
+      <p>端到端加密<br>去中心化通信</p>
+    </div>
+    <div class="dots">
+      <span class="active"></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+  <div class="right">
+    <div class="tab-bar">
+      <div class="tab active">登录</div>
+      <div class="tab">新建</div>
+    </div>
+    <div class="form-area">
+      <div class="field-group">
+        <label>档案名</label>
+        <input type="text" placeholder="选择或输入档案名">
+      </div>
+      <div class="field-group">
+        <label>密码</label>
+        <input type="password" placeholder="输入密码">
+      </div>
+      <button class="btn-primary">登 录</button>
+      <button class="btn-ghost">导入档案 / 忘记密码?</button>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ==================== 方案 C ==================== -->
+<div class="section-label">方案 C &mdash; 毛玻璃浮动卡片（暗色主题）</div>
+
+<div class="theme-toggle">
+  <button class="active" onclick="switchTheme('dark')">暗色主题</button>
+  <button onclick="switchTheme('light')">浅色主题</button>
+</div>
+
+<div id="preview-card-c">
+<div class="card-c" id="cardC">
+  <div class="hero">
+    <div class="icon">q</div>
+    <h1>欢迎使用 qTox</h1>
+    <div class="tagline">安全 · 私密 · 去中心化</div>
+  </div>
+  <div class="switch-row">
+    <div class="sw-btn active">登录档案</div>
+    <div class="sw-btn">新建档案</div>
+  </div>
+  <div class="form-pad">
+    <div class="field-group">
+      <label>用户名</label>
+      <input type="text" placeholder="选择或输入档案名" value="MyProfile">
+    </div>
+    <div class="field-group">
+      <label>密码</label>
+      <input type="password" placeholder="输入密码（无密码可留空）">
+    </div>
+    <div class="options-row">
+      <div class="check-item">
+        <span class="box">&#10003;</span> 记住密码
+      </div>
+      <div class="check-item">
+        <span class="box"></span> 自动加载
+      </div>
+    </div>
+    <button class="btn-main">登 录</button>
+    <div class="link-row">
+      <a href="#">导入已有档案</a>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ==================== 设计说明 ==================== -->
+<div class="note-box">
+  <h3>设计要点与信号连接说明</h3>
+  <ul>
+    <li>窗口默认尺寸从 410x200 增大到 520x480，布局全面使用 QVBoxLayout/QHBoxLayout 自适应，不再用绝对定位 setGeometry</li>
+    <li>全局 uiScaleFactor() 缩放：所有 px/pt 数值通过正则批量乘以 scale 系数，与设置页统一</li>
+    <li>Theme 跟随：reloadTheme() 从 Style 取 GroundBase / MainText / CardBorder / Action 等调色板色值，暗色/浅色自动切换</li>
+    <li>信号连接保持不变：loadProfile / createNewProfile / autoLoginChanged / failure / importProfile 全部保留原有槽函数签名</li>
+    <li>页面切换改用 QStackedWidget + 自定义 Tab 按钮切换，登录与新建资料页在同一容器内切换显示</li>
+    <li>设计方案一 vs 方案二 vs 方案三对比</li>
+    <li><strong>方案A（推荐）</strong>：居中卡片 +顶部品牌区（logo + 标题 + slogan）+ tab切换登录/新建 + 全宽输入框 + toggle开关。最简洁大气。</li>
+    <li><strong>方案B</strong>：左右分栏，左侧品牌展示区（logo + 标题 + 装饰光晕），右侧表单区。品牌感更强。</li>
+    <li><strong>方案C</strong>：毛玻璃浮动卡片 + 胶囊形 tab 切换。最现代，支持暗色/浅色双主题预览。</li>
+    <li>三个方案都采用统一配色：主色 #00d4aa 渐变到 #00b4d8，暗色底 #1a1b2e / #22233a</li>
+    <li>所有方案输入框均为全宽，label 在输入框上方（不是行内），更符合现代设计规范</li>
+  </ul>
+</div>
+
+<div class="note-box">
+  <h3>信号与全局缩放对接方案</h3>
+  <ul>
+    <li>构造函数保留 Paths / Style / themeColor 参数，与现有调用链完全兼容</li>
+    <li>reloadTheme() 中计算 scale = Style::uiScaleFactor()，所有尺寸/间距/字号统一乘以 scale</li>
+    <li>主窗口 SizeChanged 信号连接到 LoginScreen 的自适应槽，确保全局字体/界面大小变更时登录界面同步更新</li>
+    <li>保留所有现有信号：createNewProfile / loadProfile / autoLoginChanged / failure / windowStateChanged</li>
+    <li>QSS 样式表使用 %1~%N 占位符 + .arg() 链式替换（正确分组，避免双位占位符冲突）</li>
+  </ul>
+</div>
+
+<script>
+function switchTheme(theme) {
+  const card = document.getElementById('cardC');
+  const btns = document.querySelectorAll('.theme-toggle button');
+  btns.forEach(b => b.classList.remove('active'));
+  event.target.classList.add('active');
+  if (theme === 'light') {
+    card.classList.add('light');
+    card.querySelector('.icon').style.background = 'linear-gradient(135deg, #00c9a7, #00a8cc)';
+  } else {
+    card.classList.remove('light');
+    card.querySelector('.icon').style.background = 'linear-gradient(135deg, #00d4aa, #00b4d8)';
+  }
+}
+</script>
+
+</body>
+</html>

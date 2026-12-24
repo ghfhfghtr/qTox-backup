@@ -1,0 +1,40 @@
+body {
+    font: @baseFont;
+}
+
+p {
+    white-space: pre-wrap;
+}
+
+.action {
+    color: @action;
+    font-style: italic;
+}
+
+.typing {
+    color: @secondaryText;
+}
+
+.quote {
+    color: #5a8fbf;
+}
+
+.alert {
+    margin-left: 0px;
+    margin-right: 0px;
+    background-color: @orange;
+}
+
+.recalled {
+    color: @secondaryText;
+    font-style: italic;
+}
+
+.alert_name {
+    background-color: @orange;
+    font: @bigBold;
+}
+
+a {
+    color: @link;
+}

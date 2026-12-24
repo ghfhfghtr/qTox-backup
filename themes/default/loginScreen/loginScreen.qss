@@ -1,0 +1,195 @@
+#LoginScreen
+{
+    background-color: @themeDark;
+}
+
+#line
+{
+     color: @secondaryText;
+}
+
+#stackedWidget
+{
+    background-color: @groundBase;
+    border-radius: 12px;
+    padding: 4px;
+}
+
+#labelNewProfile,
+#labelLoadProfile
+{
+    border-style: solid;
+    border-width: 15px 0 15px 15px;
+    border-color: @groundBase @groundBase @groundBase @themeDark;
+}
+#labelNewProfile
+{
+    margin-top:125px;
+    margin-bottom:45px;
+}
+#labelLoadProfile
+{
+    margin-top:165px;
+    margin-bottom:5px;
+}
+
+LoginScreen > QPushButton,
+QStackedWidget QPushButton
+{
+    background: transparent;
+    border: none;
+    color: @mainText;
+    font-size: 9pt;
+    font-weight: bold;
+}
+
+/* 侧边导航按钮 */
+#newProfilePgbtn, #loginPgbtn
+{
+    background: @themeMediumDark;
+    border-radius: 8px;
+    padding: 2px 8px;
+    margin: 2px 8px;
+    min-height: 18px;
+}
+
+/* 主操作按钮 */
+#loginButton,
+#importButton,
+#createAccountButton
+{
+    border-radius: 6px;
+    padding: 3px 10px;
+    background-color: @btnHighlight;
+    color: @mainText;
+    font-size: 8pt;
+    font-weight: bold;
+    min-height: 18px;
+    border: none;
+}
+
+#loginButton:hover,
+#importButton:hover,
+#createAccountButton:hover
+{
+    background: @themeLight;
+}
+
+#loginButton:pressed,
+#importButton:pressed,
+#createAccountButton:pressed
+{
+    background: @themeDark;
+}
+
+QLabel, QCheckBox, QProgressBar
+{
+    color: @mainText;
+}
+
+QLabel
+{
+    font-size: 9pt;
+}
+
+QCheckBox
+{
+    font-size: 9pt;
+    spacing: 4px;
+}
+
+QCheckBox::indicator
+{
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+    border: 2px solid @secondaryText;
+}
+
+QCheckBox:disabled
+{
+    color: @secondaryText;
+}
+
+QLineEdit, PasswordEdit
+{
+    border-radius: 8px;
+    padding: 6px 10px;
+    background-color: @groundExtra;
+    border: 1px solid @secondaryText;
+    min-height: 18px;
+    font-size: 9pt;
+    color: @mainText;
+}
+
+QLineEdit:focus, PasswordEdit:focus
+{
+    border: 1px solid @btnHighlight;
+    background-color: @groundBase;
+}
+
+QComboBox
+{
+    border-radius: 8px;
+    padding: 6px 10px;
+    background-color: @groundExtra;
+    border: 1px solid @secondaryText;
+    min-height: 18px;
+    font-size: 9pt;
+    color: @mainText;
+}
+
+QComboBox:focus
+{
+    border: 1px solid @btnHighlight;
+}
+
+QComboBox::drop-down
+{
+    border: none;
+    width: 24px;
+}
+
+QComboBox::down-arrow
+{
+    image: url("@getImagePath(ui/comboDownArrow.svg)");
+    width: 12px;
+    height: 12px;
+}
+
+QComboBox QAbstractItemView
+{
+    background-color: @groundBase;
+    color: @mainText;
+    selection-background-color: @btnHighlight;
+    selection-color: @mainText;
+    border: 1px solid @secondaryText;
+    padding: 0px;
+    margin: 0px;
+    outline: none;
+}
+QComboBox QAbstractItemView::item { padding: 2px 8px; }
+
+QProgressBar
+{
+    border-radius: 6px;
+    background-color: @groundExtra;
+    min-height: 12px;
+    max-height: 12px;
+    text-align: center;
+    font-size: 8pt;
+    color: @secondaryText;
+}
+
+QProgressBar::chunk
+{
+    border-radius: 6px;
+    background-color: @btnHighlight;
+}
+
+#label_7
+{
+    border-radius: 12px;
+    background: transparent;
+    padding: 4px;
+}

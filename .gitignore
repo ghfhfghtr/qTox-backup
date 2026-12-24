@@ -1,0 +1,101 @@
+# Architecture specific extensions/prefixes
+*.[568vq]
+[568vq].out
+
+# Compiled Object files, Static and Dynamic libs (Shared Objects)
+*.o
+*.a
+*.so
+
+# Doxygen
+doc/html/*
+
+# Executables
+qtox
+*.exe
+# 例外：增量包基线必须入库，否则 Windows 增量包基线不可追溯
+# （此前 Windows 基线全在版本控制之外，94b9899 只归档了 .bin）
+!tools/release-baselines/*.exe
+build-*-Release
+build-*-Profile
+build-*-Debug
+.qtox-wrapped
+
+# Folders
+/.cache
+/.vscode
+/_site
+_[Bb]uild*/
+_obj
+_test
+libs
+__pycache__
+
+# Git
+*.orig
+*.rej
+
+# macOS
+.DS_Store
+/qtox.app
+*-e
+
+# Qt
+*.user
+moc_*
+ui_*
+qrc_*
+Makefile
+*.qm
+!translations/qtbase_zh_CN.qm
+/.qmake.stash
+
+# Rust
+target/
+.cargo/
+
+# Tarballs
+*.tar.*
+
+# 凭据（真实密钥绝不入库）
+/tools/release_config.json
+/tools/release_config.json.backup
+/release-keys/
+/self-update-pipeline-template/qtox-pipeline-quick-reference.txt.bak
+
+# Editor temp files
+*.swp
+
+# IDE support
+/compile_commands.json
+/.lsp_tidy_cache
+/third_party/ci-tools
+/third_party/deps
+
+# updater 自愈落地产物（运行时生成，非源码）
+updater.ver
+
+# ================= 构建产物（2026-10-10 清理） =================
+# 以下三类是构建/打包过程的产物，全都不该进版本控制。
+# 此前 deploy/ 与 runtime-cache/ 被误跟踪（3277 + 260 个文件），
+# 导致每次打包都产生几千个无意义的变更，且仓库凭空多出约 700 MB。
+/deploy/
+/runtime-cache/
+/_build-release/
+/_build*/
+
+# 打包脚本 / 排障时留在仓库根目录的临时日志
+/build_err.txt
+/build_stdout.txt
+/build_stderr.txt
+/build_verbose.txt
+/gpp_err.txt
+/gpp_direct_err.txt
+/ninja_err.txt
+/ninja_single.txt
+
+# 源码备份文件（.bak / .old / .tmp / 编辑器临时文件）
+*.bak
+*.old
+*.tmp
+*~

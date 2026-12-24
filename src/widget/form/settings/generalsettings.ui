@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>GeneralSettings</class>
+ <widget class="QWidget" name="GeneralSettings">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>590</width>
+    <height>511</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string notr="true">通用设置</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_2">
+   <property name="leftMargin">
+    <number>6</number>
+   </property>
+   <property name="topMargin">
+    <number>6</number>
+   </property>
+   <property name="rightMargin">
+    <number>6</number>
+   </property>
+   <property name="bottomMargin">
+    <number>6</number>
+   </property>
+   <item>
+    <widget class="VerticalOnlyScroller" name="scrollArea">
+     <property name="widgetResizable">
+      <bool>true</bool>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignTop</set>
+     </property>
+     <widget class="QWidget" name="scrollAreaWidgetContents">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>576</width>
+        <height>510</height>
+       </rect>
+      </property>
+       <layout class="QVBoxLayout" name="verticalLayout_4" stretch="0,0,0">
+        <property name="spacing">
+         <number>16</number>
+        </property>
+       <property name="topMargin">
+        <number>9</number>
+       </property>
+       <item alignment="Qt::AlignmentFlag::AlignTop">
+        <widget class="QGroupBox" name="generalGroup">
+         <property name="title">
+          <string>通用设置</string>
+         </property>
+<layout class="QVBoxLayout" name="verticalLayout_3">
+         <item>
+          <layout class="QVBoxLayout" name="startupLayout">
+            <item>
+             <widget class="ToggleSwitch" name="cbAutorun">
+              <property name="toolTip">
+               <string>操作系统启动时启动 qTox（当前档案）。</string>
+              </property>
+              <property name="text">
+               <string>开机自启</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_6">
+            <item>
+             <widget class="ToggleSwitch" name="cbSpellChecking">
+              <property name="text">
+               <string>拼写检查</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="ToggleSwitch" name="quitOnClose">
+              <property name="toolTip">
+               <string>开启后，点击关闭（×）直接退出软件，最小化（—）留在任务栏；关闭此开关后，点击关闭或最小化均收进系统托盘，可通过托盘右键菜单退出。</string>
+              </property>
+              <property name="enabled">
+               <bool>true</bool>
+              </property>
+              <property name="sizePolicy">
+               <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+                <horstretch>0</horstretch>
+                <verstretch>0</verstretch>
+               </sizepolicy>
+              </property>
+              <property name="text">
+               <string>托盘图标</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="ToggleSwitch" name="lightTrayIcon">
+              <property name="toolTip">
+               <string>默认关闭为黑色（暗色）图标，开启后切换为白色（亮色）图标，同时作用于托盘和窗口任务栏图标。</string>
+              </property>
+              <property name="enabled">
+               <bool>true</bool>
+              </property>
+              <property name="sizePolicy">
+               <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+                <horstretch>0</horstretch>
+                <verstretch>0</verstretch>
+               </sizepolicy>
+              </property>
+              <property name="text">
+               <string>托盘图标变色</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="ToggleSwitch" name="checkUpdates">
+              <property name="toolTip">
+               <string>默认关闭；开启后将自动在线检查更新并提示新版。</string>
+              </property>
+              <property name="sizePolicy">
+               <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+                <horstretch>0</horstretch>
+                <verstretch>0</verstretch>
+               </sizepolicy>
+              </property>
+              <property name="text">
+               <string>检查更新</string>
+              </property>
+             </widget>
+            </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item alignment="Qt::AlignmentFlag::AlignTop">
+         <widget class="QGroupBox" name="autoFileTransferGroup">
+          <property name="title">
+           <string>自动文件传输</string>
+          </property>
+          <layout class="QFormLayout" name="autoFileTransferFormLayout">
+           <property name="leftMargin">
+            <number>9</number>
+           </property>
+           <property name="topMargin">
+            <number>9</number>
+           </property>
+           <property name="rightMargin">
+            <number>9</number>
+           </property>
+           <property name="bottomMargin">
+            <number>9</number>
+           </property>
+           <item row="0" column="0">
+            <widget class="QLabel" name="autoAcceptFilesLabel">
+             <property name="toolTip">
+              <string>控制所有单聊和群聊的文件自动接收；好友专属接收目录优先。</string>
+             </property>
+             <property name="text">
+              <string>自动接收文件</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="ToggleSwitch" name="autoacceptFiles">
+             <property name="toolTip">
+              <string>控制所有单聊和群聊的文件自动接收；好友专属接收目录优先。</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="autoAcceptImagesLabel">
+             <property name="toolTip">
+              <string>开启后自动接收好友和群聊发送的图片，无需手动确认保存。</string>
+             </property>
+             <property name="text">
+              <string>自动接收图片</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="ToggleSwitch" name="autoAcceptImagesBox">
+             <property name="toolTip">
+              <string>开启后自动接收好友和群聊发送的图片，无需手动确认保存。</string>
+             </property>
+            </widget>
+           </item>
+
+
+           <item row="3" column="0">
+            <widget class="QLabel" name="autoAwayLabel">
+             <property name="toolTip">
+              <string>一段时间无操作后自动切换为"离开"状态。</string>
+             </property>
+             <property name="text">
+              <string>自动离开间隔：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="1">
+            <widget class="QSpinBox" name="autoAwaySpinBox">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <property name="toolTip">
+              <string>设为 0 以禁用</string>
+             </property>
+             <property name="showGroupSeparator" stdset="0">
+              <bool>true</bool>
+             </property>
+             <property name="suffix">
+              <string> 分钟</string>
+             </property>
+             <property name="minimum">
+              <number>0</number>
+             </property>
+             <property name="maximum">
+              <number>2147483647</number>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="0">
+            <widget class="QLabel" name="label">
+             <property name="text">
+              <string>全局文件保存目录：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="1">
+            <widget class="QPushButton" name="autoSaveFilesDir">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <property name="toolTip">
+              <string>单聊和群聊共用的保存目录。选择后开启自动接收；好友专属目录优先，文件大小上限仍生效。</string>
+             </property>
+            </widget>
+           </item>
+           <item row="5" column="0">
+            <widget class="QLabel" name="maxAutoAcceptSizeLabel">
+             <property name="text">
+              <string>文件大小上限：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="5" column="1">
+            <widget class="QDoubleSpinBox" name="maxAutoAcceptSizeMB">
+             <property name="suffix">
+              <string> MB</string>
+             </property>
+             <property name="minimum">
+              <double>0.000000000000000</double>
+             </property>
+             <property name="maximum">
+              <double>1024.000000000000000</double>
+             </property>
+             <property name="singleStep">
+              <double>10.000000000000000</double>
+             </property>
+            </widget>
+           </item>
+           <item row="6" column="0">
+            <widget class="QLabel" name="imageCompressionLabel">
+             <property name="toolTip">
+              <string>发送图片时进行压缩以节省带宽：非无损档位会将不含透明通道的图片转换为 JPEG（按该档位质量），大幅减小体积；含透明通道的 PNG 图片将保持无损发送。</string>
+             </property>
+             <property name="text">
+              <string>压缩发送的图片：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="6" column="1">
+            <widget class="QComboBox" name="imageCompressionBox">
+             <item>
+              <property name="text">
+               <string>不压缩（发送原图）</string>
+              </property>
+             </item>
+             <item>
+              <property name="text">
+               <string>高质量（JPEG 90）</string>
+              </property>
+             </item>
+             <item>
+              <property name="text">
+               <string>标准（JPEG 70）</string>
+              </property>
+             </item>
+             <item>
+              <property name="text">
+               <string>低质量（JPEG 40）</string>
+              </property>
+             </item>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item alignment="Qt::AlignmentFlag::AlignTop">
+         <widget class="QGroupBox" name="themeGroupBox">
+          <property name="title">
+            <string>主题颜色</string>
+          </property>
+           <layout class="QFormLayout" name="formLayout">
+            <item row="4" column="0">
+            <widget class="QLabel" name="themeColorLabel">
+             <property name="toolTip">
+              <string>界面颜色主题。可在此选择深色模式。</string>
+             </property>
+             <property name="text">
+              <string>主题颜色：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="1">
+            <widget class="QComboBox" name="themeColorCBox">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+            </widget>
+           </item>
+           <item row="5" column="1">
+            <layout class="QHBoxLayout" name="horizontalLayout_2">
+             <item>
+              <widget class="QComboBox" name="timestamp">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Preferred" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="editable">
+                <bool>true</bool>
+               </property>
+               <property name="insertPolicy">
+                <enum>QComboBox::InsertPolicy::NoInsert</enum>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="timeExample">
+               <property name="text">
+                <string notr="true">时间示例</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item row="5" column="0">
+            <widget class="QLabel" name="timestampLabel">
+             <property name="text">
+              <string>时间格式：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="7" column="1">
+            <layout class="QHBoxLayout" name="horizontalLayout_3">
+             <item>
+              <widget class="QComboBox" name="dateFormats">
+               <property name="editable">
+                <bool>true</bool>
+               </property>
+               <property name="insertPolicy">
+                <enum>QComboBox::InsertPolicy::NoInsert</enum>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="dateExample">
+               <property name="text">
+                <string notr="true">日期示例</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item row="7" column="0">
+            <widget class="QLabel" name="dateformatLabel">
+             <property name="text">
+              <string>日期格式：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="8" column="0" colspan="2">
+            <widget class="ToggleSwitch" name="autoThemeEnabled">
+             <property name="text">
+              <string>自动切换主题</string>
+             </property>
+            </widget>
+           </item>
+           <item row="9" column="0" colspan="2">
+            <widget class="ToggleSwitch" name="autoThemeFollowSystem">
+             <property name="text">
+              <string>跟随系统配色</string>
+             </property>
+            </widget>
+           </item>
+           <item row="10" column="0">
+            <widget class="QLabel" name="autoThemeDarkStartLabel">
+             <property name="text">
+              <string>深色主题开始：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="10" column="1">
+            <widget class="QTimeEdit" name="autoThemeDarkStart">
+             <property name="displayFormat">
+              <string notr="true">HH:mm</string>
+             </property>
+            </widget>
+           </item>
+           <item row="11" column="0">
+            <widget class="QLabel" name="autoThemeDarkEndLabel">
+             <property name="text">
+              <string>深色主题结束：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="11" column="1">
+            <widget class="QTimeEdit" name="autoThemeDarkEnd">
+             <property name="displayFormat">
+              <string notr="true">HH:mm</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+
+        <item>
+         <spacer name="verticalSpacer">
+         <property name="orientation">
+          <enum>Qt::Orientation::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+  <customwidgets>
+   <customwidget>
+    <class>VerticalOnlyScroller</class>
+    <extends>QScrollArea</extends>
+    <header>src/widget/form/settings/verticalonlyscroller.h</header>
+    <container>1</container>
+   </customwidget>
+   <customwidget>
+    <class>ToggleSwitch</class>
+    <extends>QCheckBox</extends>
+    <header>src/widget/form/settings/toggleswitch.h</header>
+   </customwidget>
+  </customwidgets>
+ <tabstops>
+  <tabstop>scrollArea</tabstop>
+  <tabstop>cbAutorun</tabstop>
+  <tabstop>quitOnClose</tabstop>
+   <tabstop>autoAwaySpinBox</tabstop>
+   <tabstop>autoSaveFilesDir</tabstop>
+  <tabstop>autoacceptFiles</tabstop>
+ </tabstops>
+ <resources/>
+ <connections/>
+</ui>

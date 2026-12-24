@@ -1,0 +1,21 @@
+#leftPanel {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:1,stop:0 #020710,stop:0.6 #06172e,stop:1 #0b284b);
+}
+#rightPanel, #tabBar { background: __CANVAS__; }
+QComboBox#loginUsernames, QLineEdit#loginPassword,
+QLineEdit#newUsername, QLineEdit#newPass, QLineEdit#newPassConfirm {
+    background: __INPUT__;
+    color: __TEXT__;
+    border: 1.5px solid __OUTLINE__;
+}
+QComboBox#loginUsernames:focus, QLineEdit#loginPassword:focus,
+QLineEdit#newUsername:focus, QLineEdit#newPass:focus, QLineEdit#newPassConfirm:focus {
+    border-color: __OUTLINE__;
+}
+QPushButton#tabLogin, QPushButton#tabRegister {
+    background: transparent; border: none;
+    border-bottom: 2px solid transparent; color: __SECONDARY__;
+}
+QPushButton#tabLogin[active="true"], QPushButton#tabRegister[active="true"] {
+    color: __TEXT__; border-bottom-color: __ACCENT__;
+}

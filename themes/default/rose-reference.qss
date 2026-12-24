@@ -1,0 +1,35 @@
+/* 浅色渐变主题共用控件，配色和渐变由主题组件统一提供。 */
+QPushButton {
+    background: __SOFTFILL__; color: __TEXT__; border: 1px solid __BORDER__;
+}
+QPushButton:hover { background: __SOFT__; border-color: __ACCENT__; }
+QPushButton:pressed { background: __SOFT__; border-color: __PRESSED__; }
+QPushButton[qtoxCapsuleAccent="true"],
+QPushButton#loginButton, QPushButton#createAccountButton {
+    background: __FILL__; color: white; border: 1px solid __ACCENT__;
+}
+QPushButton[qtoxCapsuleAccent="true"]:hover,
+QPushButton#loginButton:hover, QPushButton#createAccountButton:hover {
+    background: __HOVERFILL__; border-color: __HOVER__;
+}
+QPushButton:disabled, QPushButton[qtoxCapsuleAccent="true"]:disabled,
+QPushButton#loginButton:disabled, QPushButton#createAccountButton:disabled {
+    background: __INPUT__; color: __SECONDARY__; border-color: __BORDER__;
+}
+QWidget#navRail { background: __NAVFILL__; }
+QWidget#leftPanel { background: __NAVFILL__; }
+QGroupBox { background: __CARDFILL__; color: __TEXT__; border-color: __BORDER__; }
+QGroupBox::title { color: __TEXT__; }
+QLineEdit, QTextEdit, QPlainTextEdit, QComboBox, QAbstractSpinBox {
+    background: __INPUT__; color: __TEXT__; border-color: __BORDER__;
+}
+QLineEdit:focus, QTextEdit:focus, QComboBox:focus, QAbstractSpinBox:focus { border-color: __ACCENT__; }
+#profileHero, #profileCard, #profileIdentityCard { background: __CARDFILL__; border-color: __BORDER__; }
+QPushButton#rowItemBtnSm, QPushButton#profileBackupButton {
+    background: __SOFTFILL__; color: __TEXT__; border-color: __BORDER__;
+}
+QProgressBar { background: __INPUT__; color: __TEXT__; border-color: __BORDER__; }
+QProgressBar::chunk { background: __FILL__; }
+QSlider::groove:horizontal { background: __INPUT__; border: 1px solid __BORDER__; }
+QSlider::sub-page:horizontal { background: __FILL__; }
+QSlider::handle:horizontal { background: __ACCENT__; border-color: __HOVER__; }

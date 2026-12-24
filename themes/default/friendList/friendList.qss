@@ -1,0 +1,85 @@
+QScrollArea
+{
+    background: @themeMedium;
+}
+
+QScrollBar:vertical
+{
+    background: transparent;
+    width: 4px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical
+{
+    background: @scrollBarHandle;
+    min-height: 30px;
+    border-radius: 2px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical:hover
+{
+    background: @scrollBarHandleHover;
+}
+
+QScrollBar::handle:vertical:pressed
+{
+    background: @scrollBarHandlePressed;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical
+{
+    height: 0;
+    background: transparent;
+}
+
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical
+{
+    background: none;
+}
+
+QWidget#circleWidgetContainer > QFrame#line
+{
+    color: @sidebarText;
+}
+
+QWidget#circleWidgetContainer
+{
+    background-color: @themeMedium;
+}
+
+QWidget#circleWidgetContainer:hover
+{
+    background-color: @themeLight;
+}
+
+QWidget#circleWidgetContainer QLineEdit
+{
+    background-color: @themeLight;
+}
+
+QWidget#circleWidgetContainer > QLabel#status
+{
+    font-family: "Microsoft YaHei";
+    font-size: 12px;
+    font-weight: 600;
+    color: @btnHighlight;
+}
+
+QWidget#circleWidgetContainer > QLabel#name
+{
+    font: @big;
+    color: @sidebarText;
+}
+
+QLineEdit#searchContactText
+{
+    color: @sidebarText;
+    background-color: @themeMedium;
+}
+
+QLabel {
+    color: @sidebarText;
+    font-family: "Microsoft YaHei";
+}

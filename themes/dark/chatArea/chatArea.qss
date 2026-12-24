@@ -1,0 +1,52 @@
+QTextEdit
+{
+    background: @groundBase;
+    color: @mainText;
+}
+
+QGraphicsView
+{
+    border: none;
+    padding: 0px;
+}
+
+QGraphicsView > QScrollBar:vertical
+{
+    margin: 0px;
+    width: 4px;
+}
+
+QGraphicsView > QScrollBar::handle:vertical
+{
+    background-color: @scrollBarHandle;
+    margin: 0px;
+    border-radius: 2px;
+}
+
+QGraphicsView > QScrollBar::handle:vertical:hover
+{
+    background-color: @scrollBarHandleHover;
+}
+
+QGraphicsView > QScrollBar:horizontal
+{
+    margin: 0px;
+    height: 4px;
+}
+
+QGraphicsView > QScrollBar::handle:horizontal
+{
+    background-color: @scrollBarHandle;
+    margin: 0px;
+    border-radius: 2px;
+}
+
+QGraphicsView > QScrollBar::handle:horizontal:hover
+{
+    background-color: @scrollBarHandleHover;
+}
+
+QWidget
+{
+    background: @groundBase;
+}

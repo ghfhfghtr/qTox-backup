@@ -1,0 +1,31 @@
+QPushButton
+{
+    background-color: @btnHighlight;
+    background-image: url("@getImagePath(screenshotButton/screenshotButton.svg)");
+    background-repeat: none;
+    background-position: center;
+    border-top-left-radius: 5px;
+    border: none;
+    width: 24px;
+    height: 24px;
+}
+
+QPushButton:hover
+{
+    background-color: @themeLight;
+}
+
+QPushButton:pressed
+{
+    background-color: @themeDark;
+}
+
+QPushButton[enabled="false"]
+{
+    background-color: @secondaryText;
+}
+
+QPushButton:focus
+{
+    outline: none;
+}
