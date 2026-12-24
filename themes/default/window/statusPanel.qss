@@ -1,0 +1,155 @@
+QLineEdit
+{
+    background: none;
+    background-color: @themeMedium;
+    color: @nameActive;
+    border: 0px;
+    border-radius: 4px;
+}
+
+QLineEdit#searchContactText
+{
+    color: @sidebarText;
+    background-color: @themeMedium;
+    border: 1px solid @accentBorder;
+    border-radius: 8px;
+    padding: 4px 10px;
+}
+QLineEdit#searchContactText::placeholder
+{
+    color: @sidebarSecondary;
+}
+
+QToolButton
+{
+    background: none;
+    background-color: @themeMedium;
+    color: @nameActive;
+    border-style: none;
+    border-radius: 4px;
+}
+
+QToolButton#searchContactFilterBox
+{
+    color: @sidebarText;
+}
+
+QToolButton:pressed
+{
+    background-color: @themeMediumDark;
+    border-radius: 4px;
+    color: @nameActive;
+}
+
+QToolButton::menu-indicator
+{
+    image: none
+}
+
+QPushButton#green
+{
+    background: none;
+    background-color: @btnHighlight;
+    color: @mainText;
+    border-style: none;
+    border-radius: 4px;
+    padding: 4px;
+    margin: 4px 8px;
+}
+
+QPushButton#green:hover
+{
+    background-color: @themeLight;
+}
+
+QPushButton#green:pressed
+{
+    background-color: @themeDark;
+}
+
+/**
+  Uncomment this after https://github.com/qTox/qTox/pull/1640
+  is merged!
+QComboBox:down-arrow
+{
+    image: url(ui/css/down_arrow.png);
+}
+**/
+
+QListView
+{
+    background-color: @themeLight;
+    border-style: none;
+    border-radius: 4px;
+}
+
+#statusPanel
+{
+  background-color: @themeDark;
+}
+
+#statusPanel > #statusHead
+{
+  background-color: @themeDark;
+}
+
+#statusPanel > #statusHead > #nameLabel
+{
+  background-color: @themeDark;
+  font: @extraBig;
+  color: @sidebarText;
+}
+
+#statusPanel > #statusHead > #statusLabel
+{
+  background-color: transparent;
+  font: @medium;
+  color: @sidebarText;
+}
+
+#statusPanel > #statusHead > #statusLabel QLineEdit
+{
+  background-color: @themeMedium;
+  color: @sidebarText;
+  border: none;
+  border-radius: 4px;
+  padding: 2px 4px;
+  selection-background-color: @themeLight;
+}
+
+#statusPanel > #statusHead > #statusButton
+{
+    background: none;
+    background-color: @themeMedium;
+    border: none;
+    border-radius: 6px;
+    width: 20px;
+    height: 40px;
+}
+
+/*Bugged in Qt, but it's probably better to leave enabled so that users can tell it's clickable*/
+#statusPanel > #statusHead > #statusButton:hover
+{
+  background-color: @themeLight;
+}
+
+#statusPanel > #statusHead > #statusButton:pressed
+{
+  background-color: @themeMedium;
+}
+
+#statusPanel > #statusHead > #statusButton:focus
+{
+  outline: none;
+}
+
+#statusPanel > #statusHead > #statusButton::menu-indicator {image: none;}
+
+#statusPanel > #statusHead > #statusButton::menu-indicator:pressed, #statusPanel > #statusHead > #statusButton::menu-indicator:open
+{
+  image: url("@getImagePath(statusButton/menu_indicator.svg)");
+  subcontrol-origin: padding;
+  subcontrol-position: bottom center;
+  position: relative;
+  bottom: 2px;
+}

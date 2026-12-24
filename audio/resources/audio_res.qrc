@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/audio">
+        <file>call_end.s16le.pcm</file>
+        <file>call_incoming.s16le.pcm</file>
+        <file>call_outgoing.s16le.pcm</file>
+        <file>notification.s16le.pcm</file>
+        <file>custom-send.s16le.pcm</file>
+        <file>custom-receive-active.s16le.pcm</file>
+        <file>custom-receive-inactive.s16le.pcm</file>
+        <file>custom-call-end.s16le.pcm</file>
+        <file>custom-call-outgoing.s16le.pcm</file>
+        <file>custom-call-incoming.s16le.pcm</file>
+    </qresource>
+</RCC>

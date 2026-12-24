@@ -1,0 +1,36 @@
+/* 深色主题共用表面：轮廓从浅蓝紫连续过渡到蓝色。 */
+__BUTTON_SURFACE__
+QLineEdit, QTextEdit, QPlainTextEdit, QComboBox, QAbstractSpinBox {
+    background: __INPUT__;
+    color: __TEXT__;
+    border: 1px solid __OUTLINE__;
+}
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus,
+QComboBox:focus, QAbstractSpinBox:focus { border-color: __OUTLINE__; }
+QGroupBox {
+    background: __SURFACE__;
+    color: __TEXT__;
+    border: 1px solid __OUTLINE__;
+}
+QGroupBox::title { color: __TEXT__; }
+QTabBar::tab { background: __INPUT__; color: __SECONDARY__; }
+QTabBar::tab:selected { background: __SOFT__; color: __TEXT__; border-bottom-color: __ACCENT__; }
+QTabBar::tab:hover { background: __SOFT__; color: __TEXT__; }
+QMenu, QToolTip { background: __SURFACE__; color: __TEXT__; border-color: __OUTLINE__; }
+QProgressBar { background: __INPUT__; color: __TEXT__; border-color: __OUTLINE__; }
+QProgressBar::chunk { background: __FILL__; }
+QSlider::groove:horizontal { background: __INPUT__; border: 1px solid __OUTLINE__; }
+QSlider::sub-page:horizontal { background: __FILL__; }
+QSlider::handle:horizontal { background: __FILL__; border-color: __OUTLINE__; }
+
+#profileHero, #profileCard, #profileIdentityCard, #dangerCard {
+    background: __SURFACE__; border-color: __OUTLINE__;
+}
+QPushButton#rowItemBtnSm, QPushButton#profileBackupButton {
+    background: __FILL__; color: __TEXT__; border: 1px solid __OUTLINE__;
+}
+QPushButton#rowItemBtnSm:hover, QPushButton#profileBackupButton:hover {
+    background: __HOVER__; border-color: __OUTLINE__;
+}
+
+#profileHero { border-color: __HERO_OUTLINE__; }

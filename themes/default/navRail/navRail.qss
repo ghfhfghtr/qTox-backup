@@ -1,0 +1,14 @@
+#navRail { background: @themeDark; border-right: 1px solid @accentBorder; }
+#navRailScroll, #navRailScroll > QWidget, #navRailScroll QWidget { background: transparent; border: none; }
+#navRail QPushButton { background: transparent; border: none; border-radius: 20px; margin: 0; padding: 0; }
+#navRail QPushButton:hover { background: @btnHighlightSoft; }
+#navRail QPushButton:pressed { background: @themeMediumDark; }
+#navRail QPushButton:checked { background: @btnHighlightSoft; }
+#navRailSeparator { background: @accentBorder; border: none; min-height: 1px; max-height: 1px; }
+QLabel#countBadge { background: #e53935; color: white; border: none; border-radius: 8px; font-size: 11px; font-weight: bold; padding: 0; }
+#navRailUpdateDot { border: none; border-image: url("@getImagePath(navRail/icons/nav_update_dot.svg)"); background: transparent; }
+#navRailButton_toggle { qproperty-normalIcon: url("@getImagePath(navRail/icons/nav_collapse_normal.svg)"); qproperty-hoverIcon: url("@getImagePath(navRail/icons/nav_collapse_hover.svg)"); }
+#navRailButton_addFriend { qproperty-normalIcon: url("@getImagePath(navRail/icons/nav_add_friend_normal.svg)"); qproperty-hoverIcon: url("@getImagePath(navRail/icons/nav_add_friend_hover.svg)"); }
+#navRailButton_conference { qproperty-normalIcon: url("@getImagePath(navRail/icons/nav_group_normal.svg)"); qproperty-hoverIcon: url("@getImagePath(navRail/icons/nav_group_hover.svg)"); }
+#navRailButton_transfer { qproperty-normalIcon: url("@getImagePath(navRail/icons/nav_transfer_normal.svg)"); qproperty-hoverIcon: url("@getImagePath(navRail/icons/nav_transfer_hover.svg)"); }
+#navRailButton_settings { qproperty-normalIcon: url("@getImagePath(navRail/icons/nav_settings_normal.svg)"); qproperty-hoverIcon: url("@getImagePath(navRail/icons/nav_settings_hover.svg)"); }

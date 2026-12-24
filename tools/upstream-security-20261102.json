@@ -1,0 +1,448 @@
+{
+  "client": {
+    "7d46ee26": {
+      "sha": "7d46ee2629784a9430d20deae29754eba3a50981",
+      "title": "fix: Fix OOM crash in SettingsSerializer readStream() VInt decoder.",
+      "url": "https://github.com/TokTok/qTox/commit/7d46ee2629784a9430d20deae29754eba3a50981",
+      "files": [
+        "src/persistence/settingsserializer.cpp"
+      ]
+    },
+    "22a97df1": {
+      "sha": "22a97df1ead01c84362fa01c5ef7a42c4d50b5d5",
+      "title": "fix(FriendRequests): Key request buttons by widget to prevent use-after-free",
+      "url": "https://github.com/TokTok/qTox/commit/22a97df1ead01c84362fa01c5ef7a42c4d50b5d5",
+      "files": [
+        "src/persistence/settings.cpp",
+        "src/widget/form/addfriendform.cpp",
+        "src/widget/form/addfriendform.h"
+      ]
+    },
+    "ec3a0bab": {
+      "sha": "ec3a0babc8b4b7052c1b9f366023c62735122cec",
+      "title": "fix(avatar): Add some checks for SVG avatars.",
+      "url": "https://github.com/TokTok/qTox/commit/ec3a0babc8b4b7052c1b9f366023c62735122cec",
+      "files": [
+        "CMakeLists.txt",
+        "cmake/Testing.cmake",
+        "src/core/corefile.cpp",
+        "src/core/untrustedimage.cpp",
+        "src/core/untrustedimage.h",
+        "src/persistence/profile.cpp",
+        "src/widget/imagepreviewwidget.cpp",
+        "test/BUILD.bazel",
+        "test/core/untrustedimage_test.cpp"
+      ]
+    },
+    "5b5f4682": {
+      "sha": "5b5f46821d145882916f80636a902d783c82adb0",
+      "title": "fix: enable experimental toxcore thread safety",
+      "url": "https://github.com/TokTok/qTox/commit/5b5f46821d145882916f80636a902d783c82adb0",
+      "files": [
+        "src/core/toxoptions.cpp"
+      ]
+    },
+    "f6387e04": {
+      "sha": "f6387e042384e40d3839875ff3c69419f2e9ab48",
+      "title": "fix(core): Make DHT port selection truly random.",
+      "url": "https://github.com/TokTok/qTox/commit/f6387e042384e40d3839875ff3c69419f2e9ab48",
+      "files": [
+        "src/core/core.cpp"
+      ]
+    },
+    "8813ac90": {
+      "sha": "8813ac90a7fe78d63893171e04193bad19642bab",
+      "title": "fix(notify): Treat nicks and notifications as plain text.",
+      "url": "https://github.com/TokTok/qTox/commit/8813ac90a7fe78d63893171e04193bad19642bab",
+      "files": [
+        "cmake/Testing.cmake",
+        "src/platform/desktop_notifications/desktopnotify.cpp",
+        "src/platform/desktop_notifications/desktopnotifybackend.h",
+        "src/platform/desktop_notifications/desktopnotifybackend_dbus.cpp",
+        "src/platform/desktop_notifications/desktopnotifybackend_noop.cpp",
+        "src/widget/form/conferenceform.cpp",
+        "test/BUILD.bazel",
+        "test/platform/desktopnotifybackend_test.cpp"
+      ]
+    },
+    "fd47971b": {
+      "sha": "fd47971bb3346029bcd02d3ead9c2ed91fb3b3b2",
+      "title": "fix(video): uninitialized lock",
+      "url": "https://github.com/TokTok/qTox/commit/fd47971bb3346029bcd02d3ead9c2ed91fb3b3b2",
+      "files": [
+        "src/video/videoframe.h"
+      ]
+    },
+    "d76ed925": {
+      "sha": "d76ed925de38df13c31c0ccbd94ceef1cbdf95c2",
+      "title": "fix(chatform): Do not interpret 祝 and 秘 as smileys.",
+      "url": "https://github.com/TokTok/qTox/commit/d76ed925de38df13c31c0ccbd94ceef1cbdf95c2",
+      "files": [
+        ".restyled.yaml",
+        "smileys/EmojiOne/emoticons.xml",
+        "smileys/blocked_smileys.json",
+        "smileys/update_smileys.py"
+      ]
+    },
+    "92e78693": {
+      "sha": "92e78693d150269a01b66f5a21e43535c0548086",
+      "title": "fix(chatform): diagnose friend going offline during call.",
+      "url": "https://github.com/TokTok/qTox/commit/92e78693d150269a01b66f5a21e43535c0548086",
+      "files": [
+        "MAINTAINING.md",
+        "src/chatlog/chatwidget.cpp",
+        "src/model/systemmessage.h",
+        "src/widget/form/chatform.cpp",
+        "src/widget/form/chatform.h",
+        "src/widget/form/genericchatform.cpp"
+      ]
+    },
+    "6f502bac": {
+      "sha": "6f502bac264ea566970d5c4820b6311070c9fe11",
+      "title": "feat(logging): Add toxcore log level and log-to-file settings.",
+      "url": "https://github.com/TokTok/qTox/commit/6f502bac264ea566970d5c4820b6311070c9fe11",
+      "files": [
+        "src/appmanager.cpp",
+        "src/core/idebugsettings.h",
+        "src/core/toxlogger.cpp",
+        "src/core/toxlogger.h",
+        "src/core/toxoptions.cpp",
+        "src/ipc.cpp",
+        "src/persistence/settings.cpp",
+        "src/persistence/settings.h",
+        "src/widget/form/settings/advancedform.cpp",
+        "src/widget/form/settings/advancedform.h",
+        "src/widget/form/settings/advancedsettings.ui",
+        "test/persistence/settings_test.cpp"
+      ]
+    },
+    "515dcc74": {
+      "sha": "515dcc741b2473419263a647ff932a74486bf406",
+      "title": "fix: missing includes uncovered by clang-23",
+      "url": "https://github.com/TokTok/qTox/commit/515dcc741b2473419263a647ff932a74486bf406",
+      "files": [
+        "src/model/sessionchatlog.cpp",
+        "test/mock/include/mock/mockcoreidhandler.h",
+        "util/include/util/algorithm.h"
+      ]
+    },
+    "cc17033f": {
+      "sha": "cc17033faa423f7ff0c2f1ad9f9c177334bdbd9d",
+      "title": "fix: various clang tidy reports",
+      "url": "https://github.com/TokTok/qTox/commit/cc17033faa423f7ff0c2f1ad9f9c177334bdbd9d",
+      "files": [
+        "audio/src/backend/openal.cpp",
+        "src/chatlog/chatlinestorage.cpp",
+        "src/chatlog/chatlinestorage.h",
+        "src/chatlog/chatwidget.cpp",
+        "src/video/camerasource.cpp",
+        "src/widget/form/settingswidget.cpp"
+      ]
+    },
+    "264f35b3": {
+      "sha": "264f35b3ee3a0074114e7ee78077cbe446214b6d",
+      "title": "fix(gcc): gcc related failed sfinae warnings",
+      "url": "https://github.com/TokTok/qTox/commit/264f35b3ee3a0074114e7ee78077cbe446214b6d",
+      "files": [
+        "cmake/warnings/CMakeLists.txt",
+        "src/core/core.h",
+        "src/widget/contentdialog.h"
+      ]
+    },
+    "3f3033f2": {
+      "sha": "3f3033f2e930da8a22bf1ef4c13aa2f5dae5e4f2",
+      "title": "fix(cmake): nix shell command was sensitive to cwd",
+      "url": "https://github.com/TokTok/qTox/commit/3f3033f2e930da8a22bf1ef4c13aa2f5dae5e4f2",
+      "files": [
+        "CMakeLists.txt"
+      ]
+    }
+  },
+  "core": {
+    "9696e90d": {
+      "sha": "9696e90df654829c7a4550229a87d7dabf3c7ce6",
+      "title": "fix: Align group announcement interval with cleanup interval.",
+      "url": "https://github.com/TokTok/c-toxcore/commit/9696e90df654829c7a4550229a87d7dabf3c7ce6",
+      "files": [
+        {
+          "filename": "toxcore/group_announce.c",
+          "patch": "@@ -434,8 +434,6 @@ void kill_gca(GC_Announces_List *announces_list)\n     mem_delete(announces_list->mem, announces_list);\n }\n \n-/* How long we save a peer's announce before we consider it stale and remove it. */\n-#define GCA_ANNOUNCE_SAVE_TIMEOUT 30\n \n /* How often we run do_gca() */\n #define GCA_DO_GCA_TIMEOUT 1"
+        },
+        {
+          "filename": "toxcore/group_announce.h",
+          "patch": "@@ -40,6 +40,9 @@ extern \"C\" {\n /* Maximum size of a public announce. */\n #define GCA_PUBLIC_ANNOUNCE_MAX_SIZE (ENC_PUBLIC_KEY_SIZE + GCA_ANNOUNCE_MAX_SIZE)\n \n+/* How long we save a peer's announce before we consider it stale and remove it. */\n+#define GCA_ANNOUNCE_SAVE_TIMEOUT 60\n+\n typedef struct GC_Announce GC_Announce;\n typedef struct GC_Peer_Announce GC_Peer_Announce;\n typedef struct GC_Announces GC_Announces;"
+        },
+        {
+          "filename": "toxcore/group_announce_test.cc",
+          "patch": "@@ -84,8 +84,8 @@ TEST_F(Announces, AnnouncesCanTimeOut)\n     do_gca(mono_time_, gca_);\n     ASSERT_NE(gca_->root_announces, nullptr);\n \n-    // 29 seconds later, still there\n-    advance_clock(29000);\n+    // 59 seconds later, still there\n+    advance_clock(59000);\n     do_gca(mono_time_, gca_);\n     ASSERT_NE(gca_->root_announces, nullptr);\n "
+        },
+        {
+          "filename": "toxcore/group_chats.c",
+          "patch": "@@ -107,6 +107,9 @@\n /* The value the topic lock is set to when the topic lock is enabled. */\n #define GC_TOPIC_LOCK_ENABLED 0\n \n+/* Force refresh a DHT announcement for the group if we haven't refreshed after this interval */\n+#define GC_MAX_SELF_ANNOUNCE_INTERVAL (60 * 60)\n+\n static_assert(GCC_BUFFER_SIZE <= UINT16_MAX,\n               \"GCC_BUFFER_SIZE must be <= UINT16_MAX)\");\n \n@@ -7079,12 +7082,28 @@ static void do_gc_tcp(const GC_Session *_Nonnull c, GC_Chat *_Nonnull chat, void\n     }\n }\n \n+/*\n+ * Returns how often in seconds we refresh our group announcement to the DHT.\n+ */\n+#define SELF_GC_ANNOUNCE_TIMEOUT (GCA_ANNOUNCE_SAVE_TIMEOUT - 10)\n+static uint16_t get_gc_self_announce_refresh_interval(const GC_Chat *_Nonnull chat)\n+{\n+    if (chat->numpeers <= 1) {\n+        return SELF_GC_ANNOUNCE_TIMEOUT;\n+    }\n+\n+    // Slightly randomize interval each call to ensure that the group doesn't get stuck\n+    // with a bad case scenario where every or most peers in the group announce at the\n+    // same time indefinitely.\n+    const int rand_increment = random_u16(chat->rng) % 2 == 0 ? 5 : -5;\n+    const uint16_t interval = chat->numpeers * SELF_GC_ANNOUNCE_TIMEOUT + rand_increment;\n+    return min_u16(GC_MAX_SELF_ANNOUNCE_INTERVAL, interval);\n+}\n+\n /**\n- * Updates our TCP and UDP connection status and flags a new announcement if our connection has\n- * changed and we have either a UDP or TCP connection.\n+ * Updates our TCP and UDP connection status and flags a new announcement if we need one.\n  */\n #define GC_SELF_CONNECTION_CHECK_INTERVAL 5  // how often in seconds we should run this function\n-#define GC_SELF_REFRESH_ANNOUNCE_INTERVAL (60 * 20)  // how often in seconds we force refresh our group announcement\n static void do_self_connection(const GC_Session *_Nonnull c, GC_Chat *_Nonnull chat)\n {\n     if (!mono_time_is_timeout(chat->mono_time, chat->last_self_announce_check, GC_SELF_CONNECTION_CHECK_INTERVAL)) {\n@@ -7093,13 +7112,14 @@ static void do_self_connection(const GC_Session *_Nonnull c, GC_Chat *_Nonnull c\n \n     const unsigned int self_udp_status = ipport_self_copy(c->messenger->dht, &chat->self_ip_port);\n     const bool udp_change = (chat->self_udp_status != self_udp_status) && (self_udp_status != SELF_UDP_STATUS_NONE);\n+    const uint16_t refresh_interval = get_gc_self_announce_refresh_interval(chat);\n \n     // We flag a group announce if our UDP status has changed since last run, or if our last announced TCP\n     // relay is no longer valid. Additionally, we will always flag an announce in the specified interval\n     // regardless of the prior conditions. Private groups are never announced.\n     if (is_public_chat(chat) &&\n             ((udp_change || !tcp_relay_is_valid(chat->tcp_conn, chat->announced_tcp_relay_pk))\n-             || mono_time_is_timeout(chat->mono_time, chat->last_time_self_announce, GC_SELF_REFRESH_ANNOUNCE_INTERVAL))) {\n+             || mono_time_is_timeout(chat->mono_time, chat->last_time_self_announce, refresh_interval))) {\n         chat->update_self_announces = true;\n     }\n "
+        }
+      ]
+    },
+    "76b90299": {
+      "sha": "76b9029950f553f580f914509232522a05b06644",
+      "title": "fix: We now make sure to validate signature keys during handshake",
+      "url": "https://github.com/TokTok/c-toxcore/commit/76b9029950f553f580f914509232522a05b06644",
+      "files": [
+        {
+          "filename": "toxcore/crypto_core.c",
+          "patch": "@@ -78,6 +78,17 @@ void set_sig_pk(Extended_Public_Key *key, const uint8_t *sig_pk)\n     memcpy(key->sig, sig_pk, SIG_PUBLIC_KEY_SIZE);\n }\n \n+bool validate_sig_pk(const uint8_t *enc_pk, const uint8_t *sig_pk)\n+{\n+    uint8_t expected_enc_pk[ENC_PUBLIC_KEY_SIZE];\n+\n+    if (crypto_sign_ed25519_pk_to_curve25519(expected_enc_pk, sig_pk) != 0) {\n+        return false;\n+    }\n+\n+    return memcmp(expected_enc_pk, enc_pk, ENC_PUBLIC_KEY_SIZE) == 0;\n+}\n+\n const uint8_t *get_sig_sk(const Extended_Secret_Key *key)\n {\n     return key->sig;"
+        },
+        {
+          "filename": "toxcore/crypto_core.h",
+          "patch": "@@ -296,6 +296,18 @@ void set_sig_pk(Extended_Public_Key *_Nonnull key, const uint8_t *_Nonnull sig_p\n const uint8_t *_Nonnull get_sig_sk(const Extended_Secret_Key *_Nonnull key);\n const uint8_t *_Nonnull get_chat_id(const Extended_Public_Key *_Nonnull key);\n \n+/**\n+ * @brief Verifies that `sig_pk` corresponds to `enc_pk`.\n+ *\n+ * Note: This function assumes that `enc_pk` was generated via `create_extended_keypair()`.\n+ *\n+ * @param enc_pk The public encryption key that we want to validate the signature key against.\n+ * @param sig_pk The public signature key that we want to validate.\n+ *\n+ * @retval true on success.\n+ */\n+bool validate_sig_pk(const uint8_t *_Nonnull enc_pk, const uint8_t *_Nonnull sig_pk);\n+\n /**\n  * @brief Generate a new random keypair.\n  *"
+        },
+        {
+          "filename": "toxcore/group_chats.c",
+          "patch": "@@ -5643,7 +5643,14 @@ static int handle_gc_handshake_response(const GC_Chat *_Nonnull chat, const IP_P\n \n     gcc_make_session_shared_key(gconn, sender_session_pk);\n \n-    set_sig_pk(&gconn->addr.public_key, data + ENC_PUBLIC_KEY_SIZE);\n+    const uint8_t *sig_pk = data + ENC_PUBLIC_KEY_SIZE;\n+\n+    if (!validate_sig_pk(gconn->addr.public_key.enc, sig_pk)) {\n+        LOGGER_ERROR(chat->log, \"Signature key did not match encryption key.\");\n+        return -1;\n+    }\n+\n+    set_sig_pk(&gconn->addr.public_key, sig_pk);\n \n     gcc_set_recv_message_id(gconn, 2);  // handshake response is always second packet\n \n@@ -5795,6 +5802,11 @@ static int handle_gc_handshake_request(GC_Chat *_Nonnull chat, const IP_Port *_N\n \n     gcc_make_session_shared_key(gconn, sender_session_pk);\n \n+    if (!validate_sig_pk(gconn->addr.public_key.enc, public_sig_key)) {\n+        LOGGER_ERROR(chat->log, \"Signature key did not match encryption key.\");\n+        return -1;\n+    }\n+\n     set_sig_pk(&gconn->addr.public_key, public_sig_key);\n \n     if (join_type == HJ_PUBLIC && !is_public_chat(chat)) {"
+        }
+      ]
+    },
+    "ea4bab5c": {
+      "sha": "ea4bab5ce88a129cc1ca0434112c86ae5c7b7508",
+      "title": "fix(ngc): stale gconn ptr after realloc",
+      "url": "https://github.com/TokTok/c-toxcore/commit/ea4bab5ce88a129cc1ca0434112c86ae5c7b7508",
+      "files": [
+        {
+          "filename": "toxcore/group_chats.c",
+          "patch": "@@ -6002,7 +6002,7 @@ bool handle_gc_lossless_helper(const GC_Session *c, GC_Chat *chat, uint32_t peer\n  */\n static bool handle_gc_packet_fragment(const GC_Session *_Nonnull c, GC_Chat *_Nonnull chat, uint32_t peer_number, GC_Connection *_Nonnull gconn,\n                                       const uint8_t *_Nullable data, uint16_t length, uint8_t packet_type, uint64_t message_id,\n-                                      void *_Nullable userdata)\n+                                      const uint8_t *_Nonnull sender_pk, void *_Nullable userdata)\n {\n     if (gconn->last_chunk_id != 0 && message_id != gconn->last_chunk_id + 1) {\n         return gc_send_message_ack(chat, gconn, gconn->last_chunk_id + 1, GR_ACK_REQ);\n@@ -6019,6 +6019,14 @@ static bool handle_gc_packet_fragment(const GC_Session *_Nonnull c, GC_Chat *_No\n         return false;\n     }\n \n+    /* peer number can change from peer add operations in packet handlers */\n+    peer_number = get_peer_number_of_enc_pk(chat, sender_pk, false);\n+    gconn = get_gc_connection(chat, peer_number);\n+\n+    if (gconn == nullptr) {\n+        return false;\n+    }\n+\n     if (frag_ret == 0) {\n         gc_send_message_ack(chat, gconn, message_id, GR_ACK_RECV);\n     }\n@@ -6091,6 +6099,15 @@ static bool handle_gc_lossless_packet(const GC_Session *_Nonnull c, GC_Chat *_No\n \n     const int lossless_ret = gcc_handle_received_message(chat->log, chat->mem, chat->mono_time, gconn, data, (uint16_t) len, packet_type, message_id, direct_conn);\n \n+    /* peer number can change from peer add operations in packet handlers */\n+    peer_number = get_peer_number_of_enc_pk(chat, sender_pk, false);\n+    gconn = get_gc_connection(chat, peer_number);\n+\n+    if (gconn == nullptr) {\n+        mem_delete(chat->mem, data);\n+        return false;\n+    }\n+\n     if (packet_type == GP_INVITE_REQUEST && !gconn->handshaked) {  // Both peers sent request at same time\n         mem_delete(chat->mem, data);\n         return true;\n@@ -6120,7 +6137,7 @@ static bool handle_gc_lossless_packet(const GC_Session *_Nonnull c, GC_Chat *_No\n     /* handle packet fragment */\n     if (lossless_ret == 3) {\n         const bool frag_ret = handle_gc_packet_fragment(c, chat, peer_number, gconn, data, (uint16_t)len, packet_type,\n-                              message_id, userdata);\n+                              message_id, sender_pk, userdata);\n         mem_delete(chat->mem, data);\n         return frag_ret;\n     }"
+        }
+      ]
+    },
+    "69e3e4f6": {
+      "sha": "69e3e4f61dbe64f2c0f9c3607fb8ee08ccd6185e",
+      "title": "fix: Improve conference teardown memory management.",
+      "url": "https://github.com/TokTok/c-toxcore/commit/69e3e4f61dbe64f2c0f9c3607fb8ee08ccd6185e",
+      "files": [
+        {
+          "filename": "toxcore/friend_connection.c",
+          "patch": "@@ -433,7 +433,7 @@ static int handle_status(void *_Nonnull object, int id, bool status, void *_Null\n static void dht_pk_callback(void *_Nonnull object, int32_t number, const uint8_t *_Nonnull dht_public_key, void *_Nullable userdata)\n {\n     Friend_Connections *const fr_c = (Friend_Connections *)object;\n-    Friend_Conn *const friend_con = get_conn(fr_c, number);\n+    Friend_Conn *friend_con = get_conn(fr_c, number);\n \n     if (friend_con == nullptr) {\n         return;\n@@ -450,6 +450,14 @@ static void dht_pk_callback(void *_Nonnull object, int32_t number, const uint8_t\n         crypto_kill(fr_c->net_crypto, friend_con->crypt_connection_id);\n         friend_con->crypt_connection_id = -1;\n         handle_status(object, number, false, userdata); /* Going offline. */\n+\n+        /* Re-fetch before dereferencing friend_con again below,\n+         * since handle_status can realloc or free the conns array it points into. */\n+        friend_con = get_conn(fr_c, number);\n+\n+        if (friend_con == nullptr) {\n+            return;\n+        }\n     }\n \n     onion_set_friend_dht_pubkey(fr_c->onion_c, friend_con->onion_friendnum, dht_public_key);"
+        }
+      ]
+    },
+    "fc4d8629": {
+      "sha": "fc4d8629d7934db7053fd549ae73861c19993126",
+      "title": "fix(toxav): doubly linked list corruption in call_new when reusing friend numbers",
+      "url": "https://github.com/TokTok/c-toxcore/commit/fc4d8629d7934db7053fd549ae73861c19993126",
+      "files": [
+        {
+          "filename": "toxav/toxav.c",
+          "patch": "@@ -1541,6 +1541,20 @@ static ToxAVCall *call_new(ToxAV *av, Tox_Friend_Number friend_number, Toxav_Err\n         call->next = av->calls[av->calls_head];\n         av->calls[av->calls_head]->prev = call;\n         av->calls_head = friend_number;\n+    } else { /* Inserting in a hole */\n+        uint32_t i = friend_number - 1;\n+\n+        while (av->calls[i] == nullptr) {\n+            --i;\n+        }\n+\n+        call->prev = av->calls[i];\n+        call->next = av->calls[i]->next;\n+        call->prev->next = call;\n+\n+        if (call->next != nullptr) {\n+            call->next->prev = call;\n+        }\n     }\n \n     av->calls[friend_number] = call;"
+        }
+      ]
+    },
+    "13f5dd88": {
+      "sha": "13f5dd88887d56a7856f3c754fe9c51e53c617ea",
+      "title": "fix(toxav): hold lock during queue destruction",
+      "url": "https://github.com/TokTok/c-toxcore/commit/13f5dd88887d56a7856f3c754fe9c51e53c617ea",
+      "files": [
+        {
+          "filename": "toxav/video.c",
+          "patch": "@@ -336,13 +336,17 @@ void vc_kill(VCSession *vc)\n \n     vpx_codec_destroy(vc->encoder);\n     vpx_codec_destroy(vc->decoder);\n-    void *p;\n \n+    pthread_mutex_lock(vc->queue_mutex);\n+\n+    void *p;\n     while (rb_read(vc->vbuf_raw, &p)) {\n         free(p);\n     }\n \n     rb_kill(vc->vbuf_raw);\n+\n+    pthread_mutex_unlock(vc->queue_mutex);\n     pthread_mutex_destroy(vc->queue_mutex);\n     mem_delete(vc->mem, vc->queue_mutex);\n     LOGGER_DEBUG(vc->log, \"Terminated video handler: %p\", (void *)vc);"
+        }
+      ]
+    },
+    "56a8d289": {
+      "sha": "56a8d2899ff368932c337e03357e866ef556d4b9",
+      "title": "fix(rtp): wrong slot used check could lead to oob",
+      "url": "https://github.com/TokTok/c-toxcore/commit/56a8d2899ff368932c337e03357e866ef556d4b9",
+      "files": [
+        {
+          "filename": "toxav/rtp.c",
+          "patch": "@@ -246,6 +246,8 @@ static int8_t get_slot(const Logger *_Nonnull log, struct RTPWorkBufferList *_No\n         for (uint8_t i = 0; i < wkbl->next_free_entry; ++i) {\n             const struct RTPWorkBuffer *slot = &wkbl->work_buffer[i];\n \n+            assert(slot->buf != nullptr);\n+\n             if ((slot->buf->header.sequnum == header->sequnum) && (slot->buf->header.timestamp == header->timestamp)) {\n                 // Sequence number and timestamp match, so this slot belongs to\n                 // the same frame.\n@@ -416,14 +418,13 @@ static bool fill_data_into_slot(const Logger *_Nonnull log, struct RTPWorkBuffer\n     // We're either filling the data into an existing slot, or in a new one that\n     // is the next free entry.\n     assert(slot_id <= wkbl->next_free_entry);\n+    assert(slot_id < USED_RTP_WORKBUFFER_COUNT);\n     struct RTPWorkBuffer *const slot = &wkbl->work_buffer[slot_id];\n \n     assert(header != nullptr);\n     assert(is_keyframe == (bool)((header->flags & RTP_KEY_FRAME) != 0));\n \n-    if (slot->received_len == 0) {\n-        assert(slot->buf == nullptr);\n-\n+    if (slot->buf == nullptr) {\n         if (header->data_length_full > MAX_RTP_FRAME_SIZE) {\n             LOGGER_WARNING(log, \"RTP frame too large: %u > %u\", (unsigned)header->data_length_full, (unsigned)MAX_RTP_FRAME_SIZE);\n             return false;"
+        }
+      ]
+    },
+    "02daf255": {
+      "sha": "02daf25560e2b9978fa0666948614b286b71ca9b",
+      "title": "fix(network): check buffer length before reading family in unpack_ip_port",
+      "url": "https://github.com/TokTok/c-toxcore/commit/02daf25560e2b9978fa0666948614b286b71ca9b",
+      "files": [
+        {
+          "filename": "auto_tests/network_test.c",
+          "patch": "@@ -159,12 +159,42 @@ static void test_ip_equal(void)\n     ck_assert_msg(res == 0, \"ip_equal( {TOX_AF_INET6, ::1}, {TOX_AF_INET6, ::2} ): expected result 0, got %d.\", res);\n }\n \n+static void test_unpack_ip_port_bounds(void)\n+{\n+    IP_Port ipp;\n+    ipport_reset(&ipp);\n+\n+    const uint8_t dummy_v4[7] = {TOX_AF_INET, 192, 168, 1, 1, 0x12, 0x34};\n+    ck_assert_int_eq(unpack_ip_port(&ipp, dummy_v4, 0, false), -1);\n+\n+    for (uint16_t len = 1; len < (uint16_t)sizeof(dummy_v4); ++len) {\n+        ck_assert_int_eq(unpack_ip_port(&ipp, dummy_v4, len, false), -1);\n+    }\n+\n+    ck_assert_int_eq(unpack_ip_port(&ipp, dummy_v4, sizeof(dummy_v4), false), (int)sizeof(dummy_v4));\n+    ck_assert(net_family_is_ipv4(ipp.ip.family));\n+\n+    uint8_t dummy_v6[19];\n+    memset(dummy_v6, 0, sizeof(dummy_v6));\n+    dummy_v6[0] = TOX_AF_INET6;\n+    for (uint16_t len = 1; len < (uint16_t)sizeof(dummy_v6); ++len) {\n+        ck_assert_int_eq(unpack_ip_port(&ipp, dummy_v6, len, false), -1);\n+    }\n+\n+    ck_assert_int_eq(unpack_ip_port(&ipp, dummy_v6, sizeof(dummy_v6), false), (int)sizeof(dummy_v6));\n+    ck_assert(net_family_is_ipv6(ipp.ip.family));\n+\n+    const uint8_t invalid_family[7] = {0xFF, 1, 2, 3, 4, 5, 6};\n+    ck_assert_int_eq(unpack_ip_port(&ipp, invalid_family, sizeof(invalid_family), false), -1);\n+}\n+\n int main(void)\n {\n     setvbuf(stdout, nullptr, _IONBF, 0);\n \n     test_addr_resolv_localhost();\n     test_ip_equal();\n+    test_unpack_ip_port_bounds();\n \n     return 0;\n }"
+        },
+        {
+          "filename": "toxcore/DHT.c",
+          "patch": "@@ -429,6 +429,10 @@ int pack_nodes(const Logger *logger, uint8_t *data, uint16_t length, const Node_\n int unpack_nodes(Node_format *nodes, uint16_t max_num_nodes, uint16_t *processed_data_len, const uint8_t *data,\n                  uint16_t length, bool tcp_enabled)\n {\n+    if (nodes == nullptr && max_num_nodes > 0) {\n+        return -1;\n+    }\n+\n     uint32_t num = 0;\n     uint32_t len_processed = 0;\n "
+        },
+        {
+          "filename": "toxcore/network.c",
+          "patch": "@@ -804,7 +804,7 @@ int pack_ip_port(const Logger *logger, uint8_t *data, uint16_t length, const IP_\n \n int unpack_ip_port(IP_Port *ip_port, const uint8_t *data, uint16_t length, bool tcp_enabled)\n {\n-    if (data == nullptr) {\n+    if (data == nullptr || length == 0 || ip_port == nullptr) {\n         return -1;\n     }\n "
+        }
+      ]
+    },
+    "b940c22a": {
+      "sha": "b940c22a8ab9381f180f879091bf7d60106be71d",
+      "title": "fix(LAN_discovery): use interface IP and bitwise masking on Windows",
+      "url": "https://github.com/TokTok/c-toxcore/commit/b940c22a8ab9381f180f879091bf7d60106be71d",
+      "files": [
+        {
+          "filename": "toxcore/LAN_discovery.c",
+          "patch": "@@ -90,22 +90,21 @@ static Broadcast_Info *_Nullable fetch_broadcast_info(const Memory *_Nonnull mem\n         IP_ADAPTER_INFO *adapter = adapter_info;\n \n         while (adapter != nullptr) {\n-            IP gateway = {0};\n+            IP if_ip = {0};\n             IP subnet_mask = {0};\n \n             if (addr_parse_ip(adapter->IpAddressList.IpMask.String, &subnet_mask)\n-                    && addr_parse_ip(adapter->GatewayList.IpAddress.String, &gateway)) {\n-                if (net_family_is_ipv4(gateway.family) && net_family_is_ipv4(subnet_mask.family)) {\n-                    IP *ip = &broadcast->ips[broadcast->count];\n-                    ip->family = net_family_ipv4();\n-                    const uint32_t gateway_ip = net_ntohl(gateway.ip.v4.uint32);\n-                    const uint32_t subnet_ip = net_ntohl(subnet_mask.ip.v4.uint32);\n-                    const uint32_t broadcast_ip = gateway_ip + ~subnet_ip - 1;\n-                    ip->ip.v4.uint32 = net_htonl(broadcast_ip);\n-                    ++broadcast->count;\n-\n-                    if (broadcast->count >= MAX_INTERFACES) {\n-                        break;\n+                    && addr_parse_ip(adapter->IpAddressList.IpAddress.String, &if_ip)) {\n+                if (net_family_is_ipv4(if_ip.family) && net_family_is_ipv4(subnet_mask.family)) {\n+                    if (if_ip.ip.v4.uint32 != 0 && subnet_mask.ip.v4.uint32 != 0) {\n+                        IP *ip = &broadcast->ips[broadcast->count];\n+                        ip->family = net_family_ipv4();\n+                        ip->ip.v4.uint32 = if_ip.ip.v4.uint32 | ~subnet_mask.ip.v4.uint32;\n+                        ++broadcast->count;\n+\n+                        if (broadcast->count >= MAX_INTERFACES) {\n+                            break;\n+                        }\n                     }\n                 }\n             }"
+        }
+      ]
+    },
+    "daddc7fb": {
+      "sha": "daddc7fb6be7247afe0c0f9e89bc8c54e0346f64",
+      "title": "fix(events): memory leak when event field alloc fails",
+      "url": "https://github.com/TokTok/c-toxcore/commit/daddc7fb6be7247afe0c0f9e89bc8c54e0346f64",
+      "files": [
+        {
+          "filename": "other/event_tooling/generate_event_c.cpp",
+          "patch": "@@ -616,7 +616,9 @@ void generate_event_impl(const std::string& event_name, const std::vector<EventT\n                 [&](const EventTypeByteRange& t) {\n                     f << \"    if (!tox_event_\" << event_name_l << \"_set_\" << t.name_data << \"(\" << event_name_l << \", state->mem, \";\n                     f << t.name_data << \", \" << t.name_length_cb << \")) {\\n\";\n+                    f << \"        tox_event_\" << event_name_l << \"_free(\" << event_name_l << \", state->mem);\\n\";\n                     f << \"        state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\\n\";\n+                    f << \"        return;\\n\";\n                     f << \"    }\\n\";\n                 },\n                 [&](const EventTypeByteArray& t) {"
+        },
+        {
+          "filename": "toxcore/events/conference_invite.c",
+          "patch": "@@ -233,7 +233,9 @@ void tox_events_handle_conference_invite(\n     tox_event_conference_invite_set_friend_number(conference_invite, friend_number);\n     tox_event_conference_invite_set_type(conference_invite, type);\n     if (!tox_event_conference_invite_set_cookie(conference_invite, state->mem, cookie, length)) {\n+        tox_event_conference_invite_free(conference_invite, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/conference_message.c",
+          "patch": "@@ -249,7 +249,9 @@ void tox_events_handle_conference_message(\n     tox_event_conference_message_set_peer_number(conference_message, peer_number);\n     tox_event_conference_message_set_type(conference_message, type);\n     if (!tox_event_conference_message_set_message(conference_message, state->mem, message, length)) {\n+        tox_event_conference_message_free(conference_message, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/conference_peer_name.c",
+          "patch": "@@ -231,7 +231,9 @@ void tox_events_handle_conference_peer_name(\n     tox_event_conference_peer_name_set_conference_number(conference_peer_name, conference_number);\n     tox_event_conference_peer_name_set_peer_number(conference_peer_name, peer_number);\n     if (!tox_event_conference_peer_name_set_name(conference_peer_name, state->mem, name, length)) {\n+        tox_event_conference_peer_name_free(conference_peer_name, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/conference_title.c",
+          "patch": "@@ -231,7 +231,9 @@ void tox_events_handle_conference_title(\n     tox_event_conference_title_set_conference_number(conference_title, conference_number);\n     tox_event_conference_title_set_peer_number(conference_title, peer_number);\n     if (!tox_event_conference_title_set_title(conference_title, state->mem, title, length)) {\n+        tox_event_conference_title_free(conference_title, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/dht_nodes_response.c",
+          "patch": "@@ -232,7 +232,9 @@ void tox_events_handle_dht_nodes_response(\n \n     tox_event_dht_nodes_response_set_public_key(dht_nodes_response, public_key);\n     if (!tox_event_dht_nodes_response_set_ip(dht_nodes_response, state->mem, ip, ip_length)) {\n+        tox_event_dht_nodes_response_free(dht_nodes_response, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n     tox_event_dht_nodes_response_set_port(dht_nodes_response, port);\n }"
+        },
+        {
+          "filename": "toxcore/events/file_recv.c",
+          "patch": "@@ -263,7 +263,9 @@ void tox_events_handle_file_recv(\n     tox_event_file_recv_set_kind(file_recv, kind);\n     tox_event_file_recv_set_file_size(file_recv, file_size);\n     if (!tox_event_file_recv_set_filename(file_recv, state->mem, filename, filename_length)) {\n+        tox_event_file_recv_free(file_recv, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/file_recv_chunk.c",
+          "patch": "@@ -247,7 +247,9 @@ void tox_events_handle_file_recv_chunk(\n     tox_event_file_recv_chunk_set_file_number(file_recv_chunk, file_number);\n     tox_event_file_recv_chunk_set_position(file_recv_chunk, position);\n     if (!tox_event_file_recv_chunk_set_data(file_recv_chunk, state->mem, data, length)) {\n+        tox_event_file_recv_chunk_free(file_recv_chunk, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/friend_lossless_packet.c",
+          "patch": "@@ -215,7 +215,9 @@ void tox_events_handle_friend_lossless_packet(\n \n     tox_event_friend_lossless_packet_set_friend_number(friend_lossless_packet, friend_number);\n     if (!tox_event_friend_lossless_packet_set_data(friend_lossless_packet, state->mem, data, length)) {\n+        tox_event_friend_lossless_packet_free(friend_lossless_packet, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/friend_lossy_packet.c",
+          "patch": "@@ -215,7 +215,9 @@ void tox_events_handle_friend_lossy_packet(\n \n     tox_event_friend_lossy_packet_set_friend_number(friend_lossy_packet, friend_number);\n     if (!tox_event_friend_lossy_packet_set_data(friend_lossy_packet, state->mem, data, length)) {\n+        tox_event_friend_lossy_packet_free(friend_lossy_packet, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/friend_message.c",
+          "patch": "@@ -233,7 +233,9 @@ void tox_events_handle_friend_message(\n     tox_event_friend_message_set_friend_number(friend_message, friend_number);\n     tox_event_friend_message_set_type(friend_message, type);\n     if (!tox_event_friend_message_set_message(friend_message, state->mem, message, length)) {\n+        tox_event_friend_message_free(friend_message, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/friend_name.c",
+          "patch": "@@ -215,7 +215,9 @@ void tox_events_handle_friend_name(\n \n     tox_event_friend_name_set_friend_number(friend_name, friend_number);\n     if (!tox_event_friend_name_set_name(friend_name, state->mem, name, length)) {\n+        tox_event_friend_name_free(friend_name, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/friend_request.c",
+          "patch": "@@ -218,7 +218,9 @@ void tox_events_handle_friend_request(\n \n     tox_event_friend_request_set_public_key(friend_request, public_key);\n     if (!tox_event_friend_request_set_message(friend_request, state->mem, message, length)) {\n+        tox_event_friend_request_free(friend_request, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/friend_status_message.c",
+          "patch": "@@ -215,7 +215,9 @@ void tox_events_handle_friend_status_message(\n \n     tox_event_friend_status_message_set_friend_number(friend_status_message, friend_number);\n     if (!tox_event_friend_status_message_set_message(friend_status_message, state->mem, message, length)) {\n+        tox_event_friend_status_message_free(friend_status_message, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/group_custom_packet.c",
+          "patch": "@@ -231,7 +231,9 @@ void tox_events_handle_group_custom_packet(\n     tox_event_group_custom_packet_set_group_number(group_custom_packet, group_number);\n     tox_event_group_custom_packet_set_peer_id(group_custom_packet, peer_id);\n     if (!tox_event_group_custom_packet_set_data(group_custom_packet, state->mem, data, data_length)) {\n+        tox_event_group_custom_packet_free(group_custom_packet, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/group_custom_private_packet.c",
+          "patch": "@@ -231,7 +231,9 @@ void tox_events_handle_group_custom_private_packet(\n     tox_event_group_custom_private_packet_set_group_number(group_custom_private_packet, group_number);\n     tox_event_group_custom_private_packet_set_peer_id(group_custom_private_packet, peer_id);\n     if (!tox_event_group_custom_private_packet_set_data(group_custom_private_packet, state->mem, data, data_length)) {\n+        tox_event_group_custom_private_packet_free(group_custom_private_packet, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/group_invite.c",
+          "patch": "@@ -264,10 +264,14 @@ void tox_events_handle_group_invite(\n \n     tox_event_group_invite_set_friend_number(group_invite, friend_number);\n     if (!tox_event_group_invite_set_invite_data(group_invite, state->mem, invite_data, invite_data_length)) {\n+        tox_event_group_invite_free(group_invite, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n     if (!tox_event_group_invite_set_group_name(group_invite, state->mem, group_name, group_name_length)) {\n+        tox_event_group_invite_free(group_invite, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/group_message.c",
+          "patch": "@@ -264,7 +264,9 @@ void tox_events_handle_group_message(\n     tox_event_group_message_set_peer_id(group_message, peer_id);\n     tox_event_group_message_set_message_type(group_message, message_type);\n     if (!tox_event_group_message_set_message(group_message, state->mem, message, message_length)) {\n+        tox_event_group_message_free(group_message, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n     tox_event_group_message_set_message_id(group_message, message_id);\n }"
+        },
+        {
+          "filename": "toxcore/events/group_password.c",
+          "patch": "@@ -215,7 +215,9 @@ void tox_events_handle_group_password(\n \n     tox_event_group_password_set_group_number(group_password, group_number);\n     if (!tox_event_group_password_set_password(group_password, state->mem, password, password_length)) {\n+        tox_event_group_password_free(group_password, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/group_peer_exit.c",
+          "patch": "@@ -298,10 +298,14 @@ void tox_events_handle_group_peer_exit(\n     tox_event_group_peer_exit_set_peer_id(group_peer_exit, peer_id);\n     tox_event_group_peer_exit_set_exit_type(group_peer_exit, exit_type);\n     if (!tox_event_group_peer_exit_set_name(group_peer_exit, state->mem, name, name_length)) {\n+        tox_event_group_peer_exit_free(group_peer_exit, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n     if (!tox_event_group_peer_exit_set_part_message(group_peer_exit, state->mem, part_message, part_message_length)) {\n+        tox_event_group_peer_exit_free(group_peer_exit, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/group_peer_name.c",
+          "patch": "@@ -231,7 +231,9 @@ void tox_events_handle_group_peer_name(\n     tox_event_group_peer_name_set_group_number(group_peer_name, group_number);\n     tox_event_group_peer_name_set_peer_id(group_peer_name, peer_id);\n     if (!tox_event_group_peer_name_set_name(group_peer_name, state->mem, name, name_length)) {\n+        tox_event_group_peer_name_free(group_peer_name, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        },
+        {
+          "filename": "toxcore/events/group_private_message.c",
+          "patch": "@@ -264,7 +264,9 @@ void tox_events_handle_group_private_message(\n     tox_event_group_private_message_set_peer_id(group_private_message, peer_id);\n     tox_event_group_private_message_set_message_type(group_private_message, message_type);\n     if (!tox_event_group_private_message_set_message(group_private_message, state->mem, message, message_length)) {\n+        tox_event_group_private_message_free(group_private_message, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n     tox_event_group_private_message_set_message_id(group_private_message, message_id);\n }"
+        },
+        {
+          "filename": "toxcore/events/group_topic.c",
+          "patch": "@@ -231,7 +231,9 @@ void tox_events_handle_group_topic(\n     tox_event_group_topic_set_group_number(group_topic, group_number);\n     tox_event_group_topic_set_peer_id(group_topic, peer_id);\n     if (!tox_event_group_topic_set_topic(group_topic, state->mem, topic, topic_length)) {\n+        tox_event_group_topic_free(group_topic, state->mem);\n         state->error = TOX_ERR_EVENTS_ITERATE_MALLOC;\n+        return;\n     }\n }\n "
+        }
+      ]
+    },
+    "39bd5c6d": {
+      "sha": "39bd5c6d7905aaf7d020a15fb2420fe6e0e008de",
+      "title": "fix(msi): invoke error callback on init and push failure paths",
+      "url": "https://github.com/TokTok/c-toxcore/commit/39bd5c6d7905aaf7d020a15fb2420fe6e0e008de",
+      "files": [
+        {
+          "filename": "toxav/msi.c",
+          "patch": "@@ -745,6 +745,7 @@ static void handle_init(const Logger *log, MSICall *call, const MSIMessage *msg)\n \n     if (!try_handle_init(log, call, msg)) {\n         send_error(log, call->session, call->friend_number, call->error);\n+        invoke_callback(log, call, MSI_ON_ERROR);\n         kill_call(log, call);\n     }\n }\n@@ -802,6 +803,7 @@ static void handle_push(const Logger *log, MSICall *call, const MSIMessage *msg)\n \n FAILURE:\n     send_error(log, call->session, call->friend_number, call->error);\n+    invoke_callback(log, call, MSI_ON_ERROR);\n     kill_call(log, call);\n }\n "
+        }
+      ]
+    },
+    "968b33f7": {
+      "sha": "968b33f760ee444a9c50260f46f8a20ca2bc39a1",
+      "title": "fix: missing memzero on failure path",
+      "url": "https://github.com/TokTok/c-toxcore/commit/968b33f760ee444a9c50260f46f8a20ca2bc39a1",
+      "files": [
+        {
+          "filename": "toxencryptsave/toxencryptsave.c",
+          "patch": "@@ -178,6 +178,7 @@ Tox_Pass_Key *_Nullable tox_pass_key_derive_with_salt(\n                 crypto_pwhash_scryptsalsa208sha256_MEMLIMIT_INTERACTIVE) != 0) {\n         /* out of memory most likely */\n         SET_ERROR_PARAMETER(error, TOX_ERR_KEY_DERIVATION_FAILED);\n+        crypto_memzero(passkey, crypto_hash_sha256_BYTES); /* wipe plaintext pw */\n         return nullptr;\n     }\n "
+        }
+      ]
+    },
+    "93bde3ea": {
+      "sha": "93bde3eaa37ea80b6cbeda47fb31665e8f030fd3",
+      "title": "fix: Don't print strings that can lack `\\0` without length.",
+      "url": "https://github.com/TokTok/c-toxcore/commit/93bde3eaa37ea80b6cbeda47fb31665e8f030fd3",
+      "files": [
+        {
+          "filename": "toxcore/Messenger.c",
+          "patch": "@@ -2634,8 +2634,8 @@ void do_messenger(Messenger *m, void *userdata)\n             if (msgfptr != nullptr) {\n                 char id_str[TOX_BYTES_TO_STRING_BUF_SIZE];\n                 bytes_to_string(msgfptr->real_pk, CRYPTO_PUBLIC_KEY_SIZE, id_str, sizeof(id_str));\n-                LOGGER_TRACE(m->log, \"F[%2d:%2u] <%s> %s\",\n-                             dht2m[friend_idx], friend_idx, msgfptr->name,\n+                LOGGER_TRACE(m->log, \"F[%2d:%2u] <%.*s> %s\",\n+                             dht2m[friend_idx], friend_idx, msgfptr->name_length, msgfptr->name,\n                              id_str);\n             } else {\n                 char id_str[TOX_BYTES_TO_STRING_BUF_SIZE];"
+        },
+        {
+          "filename": "toxcore/os_network.c",
+          "patch": "@@ -756,9 +756,11 @@ static const char *_Nonnull net_strerror_r(int error, char *_Nonnull tmp, size_t\n \n     if (errno != 0) {\n         snprintf(tmp, tmp_size, \"error %d (strerror_r failed with errno %d)\", error, errno);\n+    } else if (retstr != tmp) {\n+        snprintf(tmp, tmp_size, \"%s\", retstr);\n     }\n \n-    return retstr;\n+    return tmp;\n }\n #else\n static const char *_Nonnull net_strerror_r(int error, char *_Nonnull tmp, size_t tmp_size)"
+        }
+      ]
+    },
+    "82b7a5c4": {
+      "sha": "82b7a5c45a78578e55687f711cf5f89658077370",
+      "title": "fix(ngc): don't log bad nicks",
+      "url": "https://github.com/TokTok/c-toxcore/commit/82b7a5c45a78578e55687f711cf5f89658077370",
+      "files": [
+        {
+          "filename": "toxcore/group_chats.c",
+          "patch": "@@ -3452,7 +3452,7 @@ static int handle_gc_nick(const GC_Session *_Nonnull c, GC_Chat *_Nonnull chat,\n     if (length == 0 || length > MAX_GC_NICK_SIZE) {\n         GC_Connection *gconn = &peer->gconn;\n         gcc_mark_for_deletion(gconn, chat->tcp_conn, GC_EXIT_TYPE_SYNC_ERR, nullptr, 0);\n-        LOGGER_WARNING(chat->log, \"Invalid nick length for nick: %s (%u)\", nick, length);\n+        LOGGER_WARNING(chat->log, \"Invalid nick length (%u) for peer (id:%u)\", length, gc_peer_id_to_int(peer->peer_id));\n         return -1;\n     }\n "
+        }
+      ]
+    },
+    "d07f10bf": {
+      "sha": "d07f10bf38fd3e8a7f81f5c6330b4d481fc33a56",
+      "title": "fix(crypto): correct assertion message in pack_extended_public_key",
+      "url": "https://github.com/TokTok/c-toxcore/commit/d07f10bf38fd3e8a7f81f5c6330b4d481fc33a56",
+      "files": [
+        {
+          "filename": "toxcore/crypto_core_pack.c",
+          "patch": "@@ -16,7 +16,7 @@ bool pack_extended_public_key(const Extended_Public_Key *key, Bin_Pack *bp)\n {\n     uint8_t ext_key[EXT_PUBLIC_KEY_SIZE];\n     static_assert(sizeof(ext_key) == sizeof(key->enc) + sizeof(key->sig),\n-                  \"extended secret key size is not the sum of the encryption and sign secret key sizes\");\n+                  \"extended public key size is not the sum of the encryption and sign public key sizes\");\n     memcpy(ext_key, key->enc, sizeof(key->enc));\n     memcpy(&ext_key[sizeof(key->enc)], key->sig, sizeof(key->sig));\n "
+        }
+      ]
+    }
+  }
+}

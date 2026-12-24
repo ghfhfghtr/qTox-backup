@@ -1,0 +1,14 @@
+QLabel
+{
+    color: @mainText;
+}
+
+QLabel:disabled
+{
+    color: @secondaryText;
+}
+
+QLabel[state="red"]
+{
+    color: #e84747;
+}

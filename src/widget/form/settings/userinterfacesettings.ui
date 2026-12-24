@@ -1,0 +1,693 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>UserInterfaceSettings</class>
+ <widget class="QWidget" name="UserInterfaceSettings">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>678</width>
+    <height>810</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string notr="true">{{ui settings}}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_2">
+   <property name="leftMargin">
+    <number>6</number>
+   </property>
+   <property name="topMargin">
+    <number>6</number>
+   </property>
+   <property name="rightMargin">
+    <number>6</number>
+   </property>
+   <property name="bottomMargin">
+    <number>6</number>
+   </property>
+   <item>
+    <widget class="VerticalOnlyScroller" name="scrollArea">
+     <property name="widgetResizable">
+      <bool>true</bool>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignTop</set>
+     </property>
+     <widget class="QWidget" name="scrollAreaWidgetContents">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>650</width>
+        <height>1104</height>
+       </rect>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout_4" stretch="0,0,0,0,0,0">
+       <property name="spacing">
+        <number>6</number>
+       </property>
+       <property name="topMargin">
+        <number>6</number>
+       </property>
+       <item>
+        <widget class="QGroupBox" name="uiScaleGroupBox">
+         <property name="title">
+          <string>全局界面大小</string>
+         </property>
+         <layout class="QFormLayout" name="uiScaleFormLayout">
+          <property name="leftMargin">
+           <number>9</number>
+          </property>
+          <property name="topMargin">
+           <number>9</number>
+          </property>
+          <property name="rightMargin">
+           <number>9</number>
+          </property>
+          <property name="bottomMargin">
+           <number>9</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="QLabel" name="uiScaleCaptionLbl">
+            <property name="text">
+             <string>界面大小：</string>
+            </property>
+            <property name="toolTip">
+             <string>最左侧自动适配，其余为 85%—200%。
+仅缩放界面元素，不改变窗口大小。</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <layout class="QHBoxLayout" name="uiScaleControlsLayout" stretch="1,0">
+            <item>
+             <widget class="DiscreteSlider" name="uiScaleSlider">
+              <property name="minimum">
+               <number>-1</number>
+              </property>
+              <property name="maximum">
+               <number>6</number>
+              </property>
+              <property name="pageStep">
+               <number>1</number>
+              </property>
+              <property name="value">
+               <number>1</number>
+              </property>
+              <property name="orientation">
+               <enum>Qt::Horizontal</enum>
+              </property>
+              <property name="tickPosition">
+               <enum>QSlider::NoTicks</enum>
+              </property>
+              <property name="tickInterval">
+               <number>1</number>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">QSlider::groove:horizontal {
+                   border: none;
+                   height: 6px;
+                   background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                               stop:0 #3da35a,
+                                               stop:1 #5cb86c);
+                   border-radius: 3px;
+               }
+               QSlider::handle:horizontal {
+                   background: #FFFFFF;
+                   border: 2px solid #3da35a;
+                   width: 16px;
+                   height: 16px;
+                   margin: -6px 0;
+                   border-radius: 8px;
+               }
+               QSlider::sub-page:horizontal {
+                   background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                               stop:0 #2e8046,
+                                               stop:1 #3da35a);
+                   border-radius: 3px;
+               }
+               QSlider::add-page:horizontal {
+                   background: rgba(61, 163, 90, 80);
+                   border-radius: 3px;
+               }
+               QSlider::tick marks down:horizontal { margin-top: 2px; }</string>
+              </property>
+             </widget>
+            </item>
+            <item alignment="Qt::AlignVCenter">
+             <widget class="QPushButton" name="uiScaleResetButton">
+              <property name="text"><string>恢复默认</string></property>
+              <property name="toolTip"><string>恢复默认的自动适配大小，不改变窗口尺寸。</string></property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="chatMessageFontSizeLabel">
+            <property name="text"><string>消息字体大小：</string></property>
+            <property name="buddy"><cstring>chatMessageFontSize</cstring></property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QSpinBox" name="chatMessageFontSize">
+            <property name="minimum"><number>8</number></property>
+            <property name="maximum"><number>48</number></property>
+            <property name="suffix"><string> 像素</string></property>
+            <property name="keyboardTracking"><bool>false</bool></property>
+            <property name="toolTip"><string>设置消息区和输入框的基础字号，实际大小同时跟随全局界面缩放。</string></property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="chatGroupBox">
+         <property name="title">
+           <string>聊天文字</string>
+         </property>
+         <layout class="QFormLayout" name="formLayout_2">
+          <property name="leftMargin">
+           <number>9</number>
+          </property>
+          <property name="topMargin">
+           <number>9</number>
+          </property>
+          <property name="rightMargin">
+           <number>9</number>
+          </property>
+          <property name="bottomMargin">
+           <number>9</number>
+          </property>
+<item row="0" column="0">
+            <widget class="QLabel" name="textStyleLabel">
+            <property name="toolTip">
+             <string>纯文本：不应用格式。
+显示格式字符：保留标记并应用格式。
+隐藏格式字符：仅显示格式化内容。
+新消息立即生效，历史消息可能需重启。</string>
+            </property>
+            <property name="text">
+             <string>文本样式：</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignVCenter</set>
+            </property>
+           </widget>
+          </item>
+<item row="0" column="1">
+            <widget class="QComboBox" name="textStyleComboBox">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="toolTip">
+             <string>选择文本样式偏好。</string>
+            </property>
+            <property name="currentIndex">
+             <number>1</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>纯文本</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>显示格式字符</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>隐藏格式字符</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="chatLogMaxLbl">
+             <property name="toolTip">
+              <string>从聊天记录中加载的消息最大数量（每个会话）。
+减小此值可提升性能。过小可能导致滚动条消失。</string>
+             </property>
+             <property name="text">
+              <string>聊天视图大小：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="5" column="1">
+            <widget class="QSpinBox" name="chatLogMaxTxt">
+             <property name="minimum">
+              <number>50</number>
+             </property>
+             <property name="maximum">
+              <number>500</number>
+             </property>
+            </widget>
+           </item>
+           <item row="6" column="0">
+            <widget class="QLabel" name="chatLogChunkLbl">
+             <property name="toolTip">
+              <string>滚动时从聊天历史中加载的消息数量。
+过小可能导致滚动条消失。</string>
+             </property>
+             <property name="text">
+              <string>加载块大小：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="6" column="1">
+            <widget class="QSpinBox" name="chatLogChunkTxt">
+             <property name="minimum">
+              <number>20</number>
+             </property>
+             <property name="maximum">
+              <number>100</number>
+             </property>
+            </widget>
+           </item>
+           <item row="7" column="0">
+            <widget class="QLabel" name="chatDisplayStyleLabel">
+             <property name="toolTip">
+              <string>选择聊天消息显示发送者名称还是发送者头像。适用于一对一和群聊。</string>
+             </property>
+             <property name="text">
+              <string>聊天显示：</string>
+             </property>
+             <property name="alignment">
+              <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignVCenter</set>
+             </property>
+            </widget>
+           </item>
+           <item row="7" column="1">
+            <widget class="QComboBox" name="chatDisplayStyleBox">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <property name="toolTip">
+              <string>在聊天消息中显示发送者名称或发送者头像。</string>
+             </property>
+             <property name="currentIndex">
+              <number>0</number>
+             </property>
+             <item>
+              <property name="text">
+               <string>显示发送者名称</string>
+              </property>
+             </item>
+             <item>
+              <property name="text">
+               <string>显示发送者头像</string>
+              </property>
+             </item>
+            </widget>
+           </item>
+           <item row="8" column="1">
+            <widget class="ToggleSwitch" name="cbHidePostNullSuffix">
+             <property name="text">
+              <string>隐藏 NULL 符号后的后缀</string>
+             </property>
+            </widget>
+           </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QGroupBox" name="bubbleGroupBox">
+          <property name="title">
+           <string>气泡消息</string>
+          </property>
+          <layout class="QFormLayout" name="bubbleFormLayout">
+           <property name="leftMargin">
+            <number>9</number>
+           </property>
+           <property name="topMargin">
+            <number>9</number>
+           </property>
+           <property name="rightMargin">
+            <number>9</number>
+           </property>
+           <property name="bottomMargin">
+            <number>9</number>
+           </property>
+           <item row="0" column="0" colspan="2">
+            <widget class="ToggleSwitch" name="useBubbleMessagesBox">
+              <property name="toolTip">
+               <string>启用后消息以气泡显示：自己的消息在右侧（蓝色气泡），收到的消息在左侧（灰色气泡）；禁用后使用简单的纯文本显示。此设置仅影响屏幕显示，不影响导出的聊天记录。</string>
+              </property>
+              <property name="text">
+               <string>气泡消息</string>
+              </property>
+            </widget>
+           </item>
+           </layout>
+           </widget>
+         </item>
+         <item>
+          <widget class="QGroupBox" name="newMessageGroup">
+         <property name="title">
+           <string>通知消息</string>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_10">
+          <property name="topMargin">
+           <number>6</number>
+          </property>
+          <item>
+           <widget class="ToggleSwitch" name="notify">
+            <property name="toolTip">
+             <string comment="tooltip for Notify setting">开启后，新消息通过通知弹窗和提示音提醒；正在查看的聊天及免打扰会话不打扰。关闭消息通知不影响来电铃声。</string>
+            </property>
+            <property name="text">
+             <string>消息通知</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="ToggleSwitch" name="unreadFriendsOnTop">
+            <property name="toolTip"><string>开启后，有未读消息的好友临时排在侧栏前面，消息已读后恢复原位置。</string></property>
+            <property name="text"><string>消息排序</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="ToggleSwitch" name="incomingCallSound">
+            <property name="toolTip">
+             <string>开启时收到来电播放铃声；关闭后仍可看到来电并正常接听，不影响通话声音。</string>
+            </property>
+            <property name="text">
+             <string>来电铃声</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="ToggleSwitch" name="showWindow">
+            <property name="toolTip">
+             <string>消息通知开启时，收到需要提醒的消息自动显示聊天窗口。关闭后仅提示，不自动打开窗口；免打扰会话不受影响。</string>
+            </property>
+            <property name="text">
+             <string>打开窗口</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="contactListGroup">
+         <property name="title">
+          <string>联系人列表</string>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_5">
+          <item>
+           <widget class="ToggleSwitch" name="cbConferencePosition">
+            <property name="toolTip">
+             <string comment="toolTip for conference positioning">开启后群聊置顶；关闭后显示在在线好友下方。</string>
+            </property>
+            <property name="text">
+             <string>群聊置顶</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="ToggleSwitch" name="cbCompactLayout">
+            <property name="toolTip">
+             <string comment="toolTip for compact layout setting">以小头像和紧凑布局显示联系人。</string>
+            </property>
+            <property name="text">
+             <string>紧凑联系人列表</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="ToggleSwitch" name="cbContactCategoryTabs">
+            <property name="toolTip">
+             <string>关闭时显示好友、群组和全部标签；开启后合并显示联系人列表。</string>
+            </property>
+            <property name="text">
+             <string>分类标签</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="ToggleSwitch" name="cbSeparateWindow">
+            <property name="toolTip">
+             <string>将好友列表与聊天窗口拆分为可独立移动的窗口。</string>
+            </property>
+            <property name="text">
+             <string>多窗口模式</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_12">
+            <property name="leftMargin">
+             <number>40</number>
+            </property>
+            <item>
+             <widget class="ToggleSwitch" name="cbDontGroupWindows">
+              <property name="enabled">
+               <bool>false</bool>
+              </property>
+              <property name="sizePolicy">
+               <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+                <horstretch>0</horstretch>
+                <verstretch>0</verstretch>
+               </sizepolicy>
+              </property>
+              <property name="text">
+               <string>在独立窗口中打开每个会话</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="ToggleSwitch" name="cbShowIdenticons">
+            <property name="toolTip">
+             <string comment="toolTip for show identicons">为未设置头像的联系人生成专属图案，重启后生效。</string>
+            </property>
+            <property name="text">
+             <string>使用标识头像代替空白头像</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="emoticonsGroupBox">
+         <property name="title">
+          <string>表情符号</string>
+         </property>
+         <layout class="QFormLayout" name="formLayout_4">
+           <item row="0" column="1">
+            <widget class="ToggleSwitch" name="useEmoticons">
+            <property name="toolTip">
+             <string>将文本表情符号显示为彩色图片，而非文本或黑白字体渲染表情。</string>
+            </property>
+            <property name="text">
+             <string>使用表情符号</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="smileyPackLabel">
+            <property name="toolTip">
+             <string>选择渲染表情符号时使用的图片集。</string>
+            </property>
+            <property name="text">
+             <string extracomment="Text on smiley pack label">Smiley pack:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QComboBox" name="smileyPackBrowser">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <spacer name="horizontalSpacer_2">
+            <property name="orientation">
+             <enum>Qt::Orientation::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>80</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item row="2" column="1">
+           <layout class="QHBoxLayout" name="horizontalLayout" stretch="0,0,0,0,0">
+            <property name="sizeConstraint">
+             <enum>QLayout::SizeConstraint::SetDefaultConstraint</enum>
+            </property>
+            <item>
+             <widget class="QLabel" name="smile1">
+              <property name="toolTip">
+               <string notr="true">:)</string>
+              </property>
+              <property name="text">
+               <string/>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignmentFlag::AlignCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="smile2">
+              <property name="toolTip">
+               <string notr="true">;)</string>
+              </property>
+              <property name="text">
+               <string/>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignmentFlag::AlignCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="smile3">
+              <property name="toolTip">
+               <string notr="true">:p</string>
+              </property>
+              <property name="text">
+               <string/>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignmentFlag::AlignCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="smile4">
+              <property name="toolTip">
+               <string notr="true">:O</string>
+              </property>
+              <property name="text">
+               <string/>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignmentFlag::AlignCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item alignment="Qt::AlignmentFlag::AlignTop">
+             <widget class="QLabel" name="smile5">
+              <property name="toolTip">
+               <string notr="true">:'(</string>
+              </property>
+              <property name="text">
+               <string/>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignmentFlag::AlignCenter</set>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="emoticonSizeLabel">
+            <property name="toolTip">
+             <string>表情符号图片的像素大小。请选择与基础字体大小相近的值。</string>
+            </property>
+            <property name="text">
+             <string>表情大小：</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QSpinBox" name="emoticonSize">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="specialValueText">
+             <string/>
+            </property>
+            <property name="suffix">
+             <string> 像素</string>
+            </property>
+            <property name="minimum">
+             <number>1</number>
+            </property>
+            <property name="maximum">
+             <number>2147483647</number>
+            </property>
+            <property name="value">
+             <number>25</number>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        </item>
+        <item>
+         <spacer name="verticalSpacer">
+         <property name="orientation">
+          <enum>Qt::Orientation::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>DiscreteSlider</class>
+   <extends>QSlider</extends>
+   <header>src/widget/tool/discreteslider.h</header>
+  </customwidget>
+  <customwidget>
+   <class>VerticalOnlyScroller</class>
+   <extends>QScrollArea</extends>
+   <header>src/widget/form/settings/verticalonlyscroller.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>ToggleSwitch</class>
+   <extends>QCheckBox</extends>
+   <header>src/widget/form/settings/toggleswitch.h</header>
+  </customwidget>
+ </customwidgets>
+ <tabstops>
+  <tabstop>scrollArea</tabstop>
+  <tabstop>textStyleComboBox</tabstop>
+  <tabstop>notify</tabstop>
+  <tabstop>incomingCallSound</tabstop>
+  <tabstop>showWindow</tabstop>
+  <tabstop>cbConferencePosition</tabstop>
+  <tabstop>cbCompactLayout</tabstop>
+  <tabstop>cbSeparateWindow</tabstop>
+  <tabstop>cbDontGroupWindows</tabstop>
+  <tabstop>useEmoticons</tabstop>
+  <tabstop>smileyPackBrowser</tabstop>
+   <tabstop>emoticonSize</tabstop>
+  </tabstops>
+ <resources/>
+ <connections/>
+</ui>

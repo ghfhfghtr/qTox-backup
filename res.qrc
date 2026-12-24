@@ -1,0 +1,351 @@
+<RCC>
+    <qresource prefix="/voice">
+        <file alias="model_worker.py">src/audio/voicechanger/model_worker.py</file>
+    </qresource>
+    <qresource prefix="/conf">
+        <file alias="nodes.json">res/nodes.json</file>
+    </qresource>
+    <qresource prefix="/font">
+        <file alias="DejaVuSans.ttf">res/font/DejaVuSans.ttf</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>themes/dark/navRail/icons/nav_add_friend_hover.svg</file>
+        <file>themes/dark/navRail/icons/nav_add_friend_normal.svg</file>
+        <file>themes/dark/navRail/icons/nav_collapse_hover.svg</file>
+        <file>themes/dark/navRail/icons/nav_collapse_normal.svg</file>
+        <file>themes/dark/navRail/icons/nav_group_hover.svg</file>
+        <file>themes/dark/navRail/icons/nav_group_normal.svg</file>
+        <file>themes/dark/navRail/icons/nav_settings_hover.svg</file>
+        <file>themes/dark/navRail/icons/nav_settings_normal.svg</file>
+        <file>themes/dark/navRail/icons/nav_transfer_hover.svg</file>
+        <file>themes/dark/navRail/icons/nav_transfer_normal.svg</file>
+        <file>themes/dark/navRail/icons/nav_cabinet_hover.svg</file>
+        <file>themes/dark/navRail/icons/nav_cabinet_normal.svg</file>
+        <file>themes/dark/navRail/icons/nav_update_dot.svg</file>
+        <file>themes/dark/navRail/navRail.qss</file>
+        <file>themes/default/navRail/icons/nav_add_friend_hover.svg</file>
+        <file>themes/default/navRail/icons/nav_add_friend_normal.svg</file>
+        <file>themes/default/navRail/icons/nav_collapse_hover.svg</file>
+        <file>themes/default/navRail/icons/nav_collapse_normal.svg</file>
+        <file>themes/default/navRail/icons/nav_group_hover.svg</file>
+        <file>themes/default/navRail/icons/nav_group_normal.svg</file>
+        <file>themes/default/navRail/icons/nav_settings_hover.svg</file>
+        <file>themes/default/navRail/icons/nav_settings_normal.svg</file>
+        <file>themes/default/navRail/icons/nav_transfer_hover.svg</file>
+        <file>themes/default/navRail/icons/nav_transfer_normal.svg</file>
+        <file>themes/default/navRail/icons/nav_cabinet_hover.svg</file>
+        <file>themes/default/navRail/icons/nav_cabinet_normal.svg</file>
+        <file>themes/default/navRail/icons/nav_update_dot.svg</file>
+        <file>themes/default/navRail/navRail.qss</file>
+
+        <file>img/add.svg</file>
+        <file>img/avatar_mask.svg</file>
+        <file>img/back_to_bottom.svg</file>
+        <file>img/file_type.svg</file>
+        <file>img/voice_type.svg</file>
+        <file>img/avatars/preset_ocean.svg</file>
+        <file>img/avatars/preset_sunset.svg</file>
+        <file>img/avatars/preset_forest.svg</file>
+        <file>img/avatars/preset_fire.svg</file>
+        <file>img/avatars/preset_night.svg</file>
+        <file>img/avatars/preset_candy.svg</file>
+        <file>img/avatars/preset_rose.svg</file>
+        <file>img/avatars/preset_aurora.svg</file>
+        <file>img/avatars/preset_cat.svg</file>
+        <file>img/avatars/preset_music.svg</file>
+        <file>img/avatars/preset_diamond.svg</file>
+        <file>img/avatars/preset_space.svg</file>
+        <file>img/caps_lock.svg</file>
+        <file>img/eye_show.svg</file>
+        <file>img/eye_hide.svg</file>
+<file>img/conference_dark.svg</file>
+<file>img/conference.svg</file>
+<file>img/contact_dark.svg</file>
+<file>img/contact.svg</file>
+<file>img/message.svg</file>
+        <file>img/icons/qtox.svg</file>
+        <file>img/login_logo.svg</file>
+        <file>img/others/logout-icon.svg</file>
+        <file>themes/default/chatForm/menuRemove.svg</file>
+        <file>themes/default/chatForm/menuGroupPlus.svg</file>
+        <file>themes/default/chatForm/menuEdit.svg</file>
+        <file>themes/default/chatForm/menuRecall.svg</file>
+        <file>themes/default/chatForm/menuPin.svg</file>
+        <file>themes/default/chatForm/menuDownload.svg</file>
+        <file>themes/default/chatForm/menuTrash.svg</file>
+        <file>themes/default/chatForm/menuExit.svg</file>
+        <file>themes/default/chatForm/menuSearch.svg</file>
+        <!-- 输入框高度钉住按钮图标。必须嵌进二进制: 用户只在桌面放 qtox.exe, 旁边没有
+             themes 目录, getThemeFolder() 会回退到 ":themes/..." 资源路径, 只嵌了
+             menu*.svg 的话钉住按钮就取不到图标。 -->
+        <file>themes/dark/chatForm/menuRemove.svg</file>
+        <file>themes/dark/chatForm/menuGroupPlus.svg</file>
+        <file>themes/dark/chatForm/menuEdit.svg</file>
+        <file>themes/dark/chatForm/menuRecall.svg</file>
+        <file>themes/dark/chatForm/menuDownload.svg</file>
+        <file>themes/dark/chatForm/menuTrash.svg</file>
+        <file>themes/dark/chatForm/menuExit.svg</file>
+        <file>themes/dark/chatForm/menuSearch.svg</file>
+        <file>img/settings.svg</file>
+        <file>img/settings/av.png</file>
+        <file>img/settings/general.png</file>
+        <file>img/settings/identity.png</file>
+        <file>img/settings/privacy.png</file>
+        <file>img/status/away_notification.svg</file>
+        <file>img/status/away.svg</file>
+        <file>img/status/busy_notification.svg</file>
+        <file>img/status/busy.svg</file>
+        <file>img/status/offline_notification.svg</file>
+        <file>img/status/offline.svg</file>
+        <file>img/status/online_notification.svg</file>
+        <file>img/status/online.svg</file>
+        <file>img/status/on_call.svg</file>
+        <file>img/taskbar/dark/taskbar_away_event.svg</file>
+        <file>img/taskbar/dark/taskbar_away.svg</file>
+        <file>img/taskbar/dark/taskbar_busy_event.svg</file>
+        <file>img/taskbar/dark/taskbar_busy.svg</file>
+        <file>img/taskbar/dark/taskbar_offline_event.svg</file>
+        <file>img/taskbar/dark/taskbar_offline.svg</file>
+        <file>img/taskbar/dark/taskbar_online_event.svg</file>
+        <file>img/taskbar/dark/taskbar_online.svg</file>
+        <file>img/taskbar/light/taskbar_away_event.svg</file>
+        <file>img/taskbar/light/taskbar_away.svg</file>
+        <file>img/taskbar/light/taskbar_busy_event.svg</file>
+        <file>img/taskbar/light/taskbar_busy.svg</file>
+        <file>img/taskbar/light/taskbar_offline_event.svg</file>
+        <file>img/taskbar/light/taskbar_offline.svg</file>
+        <file>img/taskbar/light/taskbar_online_event.svg</file>
+        <file>img/taskbar/light/taskbar_online.svg</file>
+        <file>img/transfer.svg</file>
+        <file alias="changelog.md">CHANGELOG.md</file>
+        <file>themes/dark/acceptCall/acceptCall.svg</file>
+        <file>themes/dark/addFriendForm/toxId.qss</file>
+        <file>themes/dark/chatArea/chatArea.qss</file>
+        <file>themes/dark/chatArea/chatHead.qss</file>
+        <file>themes/dark/chatArea/error.svg</file>
+        <file>themes/dark/chatArea/info.svg</file>
+        <file>themes/dark/chatArea/innerStyle.qss</file>
+        <file>themes/dark/chatArea/scrollBarDownArrow.svg</file>
+        <file>themes/dark/chatArea/scrollBarLeftArrow.svg</file>
+        <file>themes/dark/chatArea/scrollBarRightArrow.svg</file>
+        <file>themes/dark/chatArea/scrollBarUpArrow.svg</file>
+        <file>themes/dark/chatArea/spinner.svg</file>
+        <file>themes/dark/chatArea/typing.svg</file>
+        <file>themes/dark/chatForm/buttons.qss</file>
+        <file alias="themes/dark/chatForm/composerButtons.qss">themes/default/chatForm/composerButtons.qss</file>
+        <file>themes/dark/chatForm/callButton.svg</file>
+        <file>themes/dark/chatForm/callButtonOff.svg</file>
+        <file>themes/dark/chatForm/callButtonRed.svg</file>
+        <file>themes/dark/chatForm/callButtonYellow.svg</file>
+        <file>themes/dark/chatForm/emoteButton.svg</file>
+        <file>themes/dark/chatForm/emoteButtonOff.svg</file>
+        <file>themes/dark/chatForm/exitFullScreenButton.svg</file>
+        <file>themes/dark/chatForm/fileButton.svg</file>
+        <file>themes/dark/chatForm/fileButtonOff.svg</file>
+        <file>themes/dark/chatForm/fullScreenButtons.qss</file>
+        <file>themes/dark/chatForm/labels.qss</file>
+        <file>themes/dark/chatForm/micButton.svg</file>
+        <file>themes/dark/chatForm/micButtonRed.svg</file>
+        <file>themes/dark/chatForm/screenshotButton.svg</file>
+        <file>themes/dark/chatForm/screenshotButtonOff.svg</file>
+        <file>themes/dark/chatForm/selfDestructButton.svg</file>
+        <file>themes/dark/chatForm/searchButton.svg</file>
+        <file>themes/dark/chatForm/searchCalendarButton.svg</file>
+        <file>themes/dark/chatForm/searchDownButton.svg</file>
+        <file>themes/dark/chatForm/searchHideButton.svg</file>
+        <file>themes/dark/chatForm/searchSettingsButton.svg</file>
+        <file>themes/dark/chatForm/searchUpButton.svg</file>
+        <file>themes/dark/chatForm/sendButton.svg</file>
+        <file>themes/dark/chatForm/sendButtonOff.svg</file>
+        <file>themes/dark/chatForm/videoButton.svg</file>
+        <file>themes/dark/chatForm/videoButtonOff.svg</file>
+        <file>themes/dark/chatForm/videoButtonRed.svg</file>
+        <file>themes/dark/chatForm/videoButtonYellow.svg</file>
+        <file>themes/dark/chatForm/videoPreview.svg</file>
+        <file>themes/dark/chatForm/videoPreviewRed.svg</file>
+        <file>themes/dark/chatForm/voiceButton.svg</file>
+        <file>themes/dark/chatForm/voiceButtonOff.svg</file>
+        <file>themes/dark/chatForm/volButton.svg</file>
+        <file>themes/dark/chatForm/recordingPauseButton.svg</file>
+        <file>themes/dark/chatForm/recordingDiscardButton.svg</file>
+        <file>themes/dark/chatForm/recordingResumeButton.svg</file>
+        <file>themes/dark/chatForm/volButtonRed.svg</file>
+        <file>themes/dark/contentDialog/contentDialog.qss</file>
+        <file>themes/dark/emoticonWidget/dot_page_current.svg</file>
+        <file>themes/dark/emoticonWidget/dot_page_hover.svg</file>
+        <file>themes/dark/emoticonWidget/dot_page.svg</file>
+        <file>themes/dark/emoticonWidget/emoticonWidget.qss</file>
+        <file>themes/dark/fileTransferInstance/arrow_black.svg</file>
+        <file>themes/dark/fileTransferInstance/arrow_white.svg</file>
+        <file>themes/dark/fileTransferInstance/browse.svg</file>
+        <file>themes/dark/fileTransferInstance/dir.svg</file>
+        <file>themes/dark/fileTransferInstance/filetransferWidget.qss</file>
+        <file>themes/dark/fileTransferInstance/no_dark.svg</file>
+        <file>themes/dark/fileTransferInstance/no.svg</file>
+        <file>themes/dark/fileTransferInstance/pause_dark.svg</file>
+        <file>themes/dark/fileTransferInstance/pause.svg</file>
+        <file>themes/dark/fileTransferInstance/yes.svg</file>
+        <file>themes/dark/fileTransferWidget/fileDone.svg</file>
+        <file>themes/dark/friendList/friendList.qss</file>
+        <file>themes/dark/genericChatRoomWidget/genericChatRoomWidget.qss</file>
+        <file>themes/dark/loginScreen/loginScreen.qss</file>
+        <file>themes/dark/msgEdit/msgEdit.qss</file>
+        <file>themes/dark/notificationEdge/notificationEdge.qss</file>
+        <file>themes/dark/palette.ini</file>
+        <file>themes/dark/star-night.qss</file>
+        <file>themes/dark/reference-controls.qss</file>
+        <file>themes/dark/reference-login.qss</file>
+        <file>themes/dark/rejectCall/rejectCall.svg</file>
+        <file>themes/dark/settings/checkboxChecked.svg</file>
+        <file>themes/dark/settings/checkboxCheckedDisabled.svg</file>
+        <file>themes/dark/settings/checkboxCheckWhite.svg</file>
+        <file>themes/dark/settings/mainHead.qss</file>
+        <file>themes/dark/statusButton/menu_indicator.svg</file>
+        <file>themes/dark/statusButton/statusButton.qss</file>
+        <file>themes/dark/tooliconsZone/icons_add_hover.svg</file>
+        <file>themes/dark/tooliconsZone/icons_add_normal.svg</file>
+        <file>themes/dark/tooliconsZone/icons_conference_hover.svg</file>
+        <file>themes/dark/tooliconsZone/icons_conference_normal.svg</file>
+        <file>themes/dark/tooliconsZone/icons_settings_hover.svg</file>
+        <file>themes/dark/tooliconsZone/icons_settings_normal.svg</file>
+        <file>themes/dark/tooliconsZone/icons_transfer_hover.svg</file>
+        <file>themes/dark/tooliconsZone/icons_transfer_normal.svg</file>
+        <file>themes/dark/window/general.qss</file>
+        <file>themes/dark/window/profile.qss</file>
+        <file>themes/dark/window/statusPanel.qss</file>
+        <file>themes/dark/window/window.qss</file>
+        <file>themes/default/acceptCall/acceptCall.svg</file>
+        <file>themes/default/addFriendForm/toxId.qss</file>
+        <file>themes/default/chatArea/chatArea.qss</file>
+        <file>themes/default/chatArea/chatHead.qss</file>
+        <file>themes/default/chatArea/error.svg</file>
+        <file>themes/default/chatArea/info.svg</file>
+        <file>themes/default/chatArea/innerStyle.qss</file>
+        <file>themes/default/chatArea/scrollBarDownArrow.svg</file>
+        <file>themes/default/chatArea/scrollBarLeftArrow.svg</file>
+        <file>themes/default/chatArea/scrollBarRightArrow.svg</file>
+        <file>themes/default/chatArea/scrollBarUpArrow.svg</file>
+        <file>themes/default/chatArea/spinner.svg</file>
+        <file>themes/default/chatArea/typing.svg</file>
+        <file>themes/default/chatForm/buttons.qss</file>
+        <file>themes/default/chatForm/composerButtons.qss</file>
+        <file>themes/default/chatForm/callButton.svg</file>
+        <file>themes/default/chatForm/callButtonOff.svg</file>
+        <file>themes/default/chatForm/callButtonRed.svg</file>
+        <file>themes/default/chatForm/callButtonYellow.svg</file>
+        <file>themes/default/chatForm/emoteButton.svg</file>
+        <file>themes/default/chatForm/emoteButtonOff.svg</file>
+        <file>themes/default/chatForm/exitFullScreenButton.svg</file>
+        <file>themes/default/chatForm/fileButton.svg</file>
+        <file>themes/default/chatForm/fileButtonOff.svg</file>
+        <file>themes/default/chatForm/fullScreenButtons.qss</file>
+        <file>themes/default/chatForm/labels.qss</file>
+        <file>themes/default/chatForm/micButton.svg</file>
+        <file>themes/default/chatForm/micButtonRed.svg</file>
+        <file>themes/default/chatForm/screenshotButton.svg</file>
+        <file>themes/default/chatForm/screenshotButtonOff.svg</file>
+        <file>themes/default/chatForm/selfDestructButton.svg</file>
+        <file>themes/default/chatForm/searchButton.svg</file>
+        <file>themes/default/chatForm/searchCalendarButton.svg</file>
+        <file>themes/default/chatForm/searchDownButton.svg</file>
+        <file>themes/default/chatForm/searchHideButton.svg</file>
+        <file>themes/default/chatForm/searchSettingsButton.svg</file>
+        <file>themes/default/chatForm/searchUpButton.svg</file>
+        <file>themes/default/chatForm/sendButton.svg</file>
+        <file>themes/default/chatForm/sendButtonOff.svg</file>
+        <file>themes/default/chatForm/videoButton.svg</file>
+        <file>themes/default/chatForm/videoButtonOff.svg</file>
+        <file>themes/default/chatForm/videoButtonRed.svg</file>
+        <file>themes/default/chatForm/videoButtonYellow.svg</file>
+        <file>themes/default/chatForm/videoPreview.svg</file>
+        <file>themes/default/chatForm/videoPreviewRed.svg</file>
+        <file>themes/default/chatForm/voiceButton.svg</file>
+        <file>themes/default/chatForm/voiceButtonOff.svg</file>
+        <file>themes/default/chatForm/volButton.svg</file>
+        <file>themes/default/chatForm/recordingPauseButton.svg</file>
+        <file>themes/default/chatForm/recordingDiscardButton.svg</file>
+        <file>themes/default/chatForm/recordingResumeButton.svg</file>
+        <file>themes/default/chatForm/volButtonRed.svg</file>
+        <file>themes/default/contentDialog/contentDialog.qss</file>
+        <file>themes/default/emoticonWidget/dot_page_current.svg</file>
+        <file>themes/default/emoticonWidget/dot_page_hover.svg</file>
+        <file>themes/default/emoticonWidget/dot_page.svg</file>
+        <file>themes/default/emoticonWidget/emoticonWidget.qss</file>
+        <file>themes/default/fileTransferInstance/arrow_black.svg</file>
+        <file>themes/default/fileTransferInstance/arrow_white.svg</file>
+        <file>themes/default/fileTransferInstance/browse.svg</file>
+        <file>themes/default/fileTransferInstance/dir.svg</file>
+        <file>themes/default/fileTransferInstance/filetransferWidget.qss</file>
+        <file>themes/default/fileTransferInstance/no_dark.svg</file>
+        <file>themes/default/fileTransferInstance/no.svg</file>
+        <file>themes/default/fileTransferInstance/pause_dark.svg</file>
+        <file>themes/default/fileTransferInstance/pause.svg</file>
+        <file>themes/default/fileTransferInstance/yes.svg</file>
+        <file>themes/default/fileTransferWidget/fileDone.svg</file>
+        <file>themes/default/friendList/friendList.qss</file>
+        <file>themes/default/genericChatRoomWidget/genericChatRoomWidget.qss</file>
+        <file>themes/default/loginScreen/loginScreen.qss</file>
+        <file>themes/default/msgEdit/msgEdit.qss</file>
+        <file>themes/default/notificationEdge/notificationEdge.qss</file>
+        <file>themes/default/palette.ini</file>
+        <file>themes/default/rose-reference.qss</file>
+        <file>themes/default/rejectCall/rejectCall.svg</file>
+        <file>themes/default/settings/checkboxCheckWhite.svg</file>
+        <file>themes/default/settings/mainHead.qss</file>
+        <file>themes/default/statusButton/menu_indicator.svg</file>
+        <file>themes/default/statusButton/statusButton.qss</file>
+        <file>themes/default/tooliconsZone/icons_add_hover.svg</file>
+        <file>themes/default/tooliconsZone/icons_add_normal.svg</file>
+        <file>themes/default/tooliconsZone/icons_conference_hover.svg</file>
+        <file>themes/default/tooliconsZone/icons_conference_normal.svg</file>
+        <file>themes/default/tooliconsZone/icons_settings_hover.svg</file>
+        <file>themes/default/tooliconsZone/icons_settings_normal.svg</file>
+        <file>themes/default/tooliconsZone/icons_transfer_hover.svg</file>
+        <file>themes/default/tooliconsZone/icons_transfer_normal.svg</file>
+        <file>themes/default/window/general.qss</file>
+        <file>themes/default/window/profile.qss</file>
+        <file>themes/default/window/statusPanel.qss</file>
+        <file>themes/default/window/window.qss</file>
+        <file>themes/dark/ui/comboDownArrow.svg</file>
+        <file>themes/dark/ui/spinDownArrow.svg</file>
+        <file>themes/dark/ui/spinUpArrow.svg</file>
+        <file>themes/default/ui/comboDownArrow.svg</file>
+        <file>themes/default/ui/spinDownArrow.svg</file>
+        <file>themes/default/ui/spinUpArrow.svg</file>
+    </qresource>
+    <qresource prefix="/translations">
+        <file alias="zh_CN.qm">translations/zh_CN.qm</file>
+        <file alias="qtbase_zh_CN.qm">translations/qtbase_zh_CN.qm</file>
+    </qresource>
+    <qresource prefix="/audio">
+    </qresource>
+    <qresource prefix="/">
+        <file alias="img/backgrounds/cactus.jpg">img/backgrounds/cactus.jpg</file>
+        <file alias="img/backgrounds/violet_wave.jpg">img/backgrounds/violet_wave.jpg</file>
+        <file alias="img/backgrounds/gradient_01.jpg">img/backgrounds/gradient_01.jpg</file>
+        <file alias="img/backgrounds/gradient_05.jpg">img/backgrounds/gradient_05.jpg</file>
+        <file alias="img/backgrounds/gradient_07.jpg">img/backgrounds/gradient_07.jpg</file>
+        <file alias="img/backgrounds/gradient_09.jpg">img/backgrounds/gradient_09.jpg</file>
+        <file alias="img/backgrounds/gradient_10.jpg">img/backgrounds/gradient_10.jpg</file>
+        <file alias="img/backgrounds/gradient_13.jpg">img/backgrounds/gradient_13.jpg</file>
+        <file alias="img/backgrounds/user_bg_01.jpg">img/backgrounds/user_bg_01.jpg</file>
+        <file alias="img/backgrounds/user_bg_02.jpg">img/backgrounds/user_bg_02.jpg</file>
+        <file alias="img/backgrounds/user_bg_03.jpg">img/backgrounds/user_bg_03.jpg</file>
+        <file alias="img/backgrounds/user_bg_04.jpg">img/backgrounds/user_bg_04.jpg</file>
+        <file alias="img/backgrounds/user_bg_05.jpg">img/backgrounds/user_bg_05.jpg</file>
+        <file alias="img/backgrounds/user_bg_06.jpg">img/backgrounds/user_bg_06.jpg</file>
+        <file alias="img/backgrounds/user_bg_07.jpg">img/backgrounds/user_bg_07.jpg</file>
+        <file alias="img/backgrounds/user_bg_08.jpg">img/backgrounds/user_bg_08.jpg</file>
+        <file alias="img/backgrounds/user_bg_09.jpg">img/backgrounds/user_bg_09.jpg</file>
+        <file alias="img/backgrounds/user_bg_16.jpg">img/backgrounds/user_bg_16.jpg</file>
+        <file alias="img/backgrounds/user_bg_17.jpg">img/backgrounds/user_bg_17.jpg</file>
+        <file alias="img/backgrounds/user_bg_18.jpg">img/backgrounds/user_bg_18.jpg</file>
+        <file alias="img/backgrounds/user_bg_19.jpg">img/backgrounds/user_bg_19.jpg</file>
+        <file alias="img/backgrounds/user_bg_20.jpg">img/backgrounds/user_bg_20.jpg</file>
+        <file alias="img/backgrounds/user_bg_21.jpg">img/backgrounds/user_bg_21.jpg</file>
+        <file alias="img/backgrounds/user_bg_22.jpg">img/backgrounds/user_bg_22.jpg</file>
+        <file alias="img/backgrounds/user_bg_23.jpg">img/backgrounds/user_bg_23.jpg</file>
+        <file alias="img/backgrounds/user_bg_24.jpg">img/backgrounds/user_bg_24.jpg</file>
+        <file alias="img/backgrounds/user_bg_25.jpg">img/backgrounds/user_bg_25.jpg</file>
+    </qresource>
+</RCC>

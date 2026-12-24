@@ -1,0 +1,30 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright © 2014-2019 by The qTox Project Contributors
+ * Copyright © 2024-2026 The TokTok team.
+ */
+
+#pragma once
+
+#include <QPixmap>
+
+#include "../chatlinecontent.h"
+
+class Image : public ChatLineContent
+{
+public:
+    Image(QSize size, const QString& filename);
+    Image(QSize size, const QPixmap& pixmap);
+
+    QRectF boundingRect() const override;
+    void paint(QPainter* painter, const QStyleOptionGraphicsItem* option, QWidget* widget) override;
+    void setWidth(float width) override;
+    qreal getAscent() const override;
+    // 【自定义】true=图片中心为原点（默认），false=左上角为原点（用于气泡模式贴边头像）
+    void setCentered(bool centered);
+    void setPixmap(const QPixmap& pixmap);
+
+private:
+    QSize size;
+    QPixmap pmap;
+    bool centered = true;
+};

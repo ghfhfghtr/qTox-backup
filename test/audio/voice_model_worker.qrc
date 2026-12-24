@@ -1,0 +1,1 @@
+<RCC><qresource prefix="/voice"><file alias="model_worker.py">../../src/audio/voicechanger/model_worker.py</file></qresource></RCC>
